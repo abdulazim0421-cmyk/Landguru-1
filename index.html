@@ -1,364 +1,772 @@
 <!doctype html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <link rel="stylesheet" href="./css/style.css">
-    <title>WorkTap</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>Document</title>
 </head>
-<body class="bg-gray-50 text-gray-900">
-<header class="bg-[#F7F6FF] shadow-sm py-5 px-5 md:px-0">
-    <div class="container mx-auto flex justify-between items-center">
-        <a href="#" class="flex items-center">
-            <img src="./img/icons/icon.svg" alt="Logo" class="w-[195px] h-[40px] flex-shrink-0" />
-        </a>
+<body>
+<div class="hero-background">
+    <header class="header">
+        <nav class="navbar container">
+            <div class="logo">Landguru</div>
+            <nav class="nav-header">
+                <ul>
+                    <li><a class="nav__link" href="#">Home</a></li>
+                    <li class="nav__item--has-dropdown">
+                        <a class="nav__link" href="#">Advertise <span class="arrow">▼</span></a>
+                        <ul class="dropdown">
+                            <li><a class="dropdown__link" href="#">Marketing Campaigns</a></li>
+                            <li><a class="dropdown__link" href="#">Banner Ads</a></li>
+                            <li><a class="dropdown__link" href="#">Sponsored Content</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav__item--has-dropdown">
+                        <a class="nav__link" href="#">Supports <span class="arrow">▼</span></a>
+                        <ul class="dropdown">
+                            <li><a class="dropdown__link" href="#">FAQ</a></li>
+                            <li><a class="dropdown__link" href="#">Help Center</a></li>
+                            <li><a class="dropdown__link" href="#">Live Chat</a></li>
+                            <li><a class="dropdown__link" href="#">Support Tickets</a></li>
+                        </ul>
+                    </li>
+                    <li><a class="nav__link" href="#">Contact</a></li>
+                </ul>
+            </nav>
 
-        <ul class="hidden md:flex gap-10 list-none">
-            <li><a href="exchange.html" class="text-dark font-medium hover:text-[#1DBF73] transition-colors">Биржа</a></li>
-            <li><a href="#" class="text-dark font-medium hover:text-[#1DBF73] transition-colors">Ворки</a></li>
-            <li><a href="#" class="text-dark font-medium hover:text-[#1DBF73] transition-colors">Конкурсы</a></li>
-            <li><a href="#" class="text-dark font-medium hover:text-[#1DBF73] transition-colors">Создать ворк</a></li>
-            <li><a href="#" class="text-dark font-medium hover:text-[#1DBF73] transition-colors">Создать заказ</a></li>
-        </ul>
+            <button class="btn-small">Get Started</button>
+        </nav>
 
-        <div class="flex gap-2.5">
-            <button class="px-8 py-3 bg-[#F2F0FE] text-[#1DBF73] rounded-3xl font-medium text-sm transition-all duration-300 hover:bg-green-100 hover:shadow-lg hover:scale-105">Регистрация</button>
-            <button class="px-8 py-3 bg-[#1DBF73] text-[#F6FAFD] rounded-3xl font-medium text-sm shadow-lg transition-all duration-300 hover:bg-green-600 hover:shadow-lg hover:scale-105 ">Войти</button>
-        </div>
-    </div>
-</header>
+        <div class="content container">
 
-<main>
-    <section class="bg-[#F7F6FF] py-12 md:py-20 px-5 md:px-0">
-        <div class="container mx-auto flex flex-col md:flex-row items-center justify-between gap-10">
-            <div class="max-w-[580px]">
-                <h1 class="text-2xl md:text-4xl font-bold text-gray-900 mb-4">
-                    Покупайте фриланс-услуги в <span class="text-[#1DBF73]">два клика</span>
+            <div class="left">
+                <h1>
+                    Experience your<br>
+                    ultimate mobile<br>
+                    application
                 </h1>
-                <p class="text-lg font-medium text-gray-900 mb-6 max-w-[500px]">
-                    Ворк — единица работы продавца, которую можно купить как товар в магазине.
+
+                <p class="text">
+                    Get your blood tests delivered at let home collect sample
+                    from the victory of the mangaments that supplies best
+                    design system guidelines ever.
                 </p>
 
-                <div class="flex flex-col sm:flex-row gap-3 mb-6 max-w-[px]">
-                    <input type="text" placeholder="Что нужно сделать?" class="flex-1 px-5 py-5 rounded-full bg-[#F2F0FE] text-[#656084] focus:outline-none" />
-                    <button class="w-full sm:w-auto px-12 py-5 bg-[#FBA457] text-white rounded-full font-medium whitespace-nowrap border-2 border-[#F2F0FE] transition-all duration-300 hover:bg-amber-800">Найти</button>
+                <div class="buttons">
+                    <button class="btn btn-main">Get Started</button>
+                    <button class="btn btn-video"><svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M12.5 0C5.5965 0 0 5.59678 0 12.4995C0 19.4043 5.5965 25.0005 12.5 25.0005C19.4035 25.0005 25 19.4043 25 12.4995C25 5.59678 19.4035 0 12.5 0ZM16.8203 13.1624L10.5703 17.0693C10.4439 17.1484 10.3 17.1876 10.1563 17.1876C10.0261 17.1876 9.89548 17.1548 9.77749 17.0892C9.52916 16.9522 9.37502 16.6898 9.37502 16.407V8.5941C9.37502 8.3102 9.52916 8.04838 9.77749 7.91076C10.0258 7.77204 10.3295 7.78011 10.5703 7.93173L16.8203 11.8371C17.0486 11.9806 17.1875 12.2312 17.1875 12.4995C17.1875 12.7693 17.0486 13.0204 16.8203 13.1624Z" fill="white"/>
+                    </svg>Watch Video</button>
                 </div>
 
-                <div class="flex flex-wrap gap-3 max-w-[530px]">
-                    <button class="px-5 py-2.5 text-gray-900 font-normal text-sm rounded-full border border-[#F2F0FE] hover:bg-gray-300 transition-colors">Тексты и переводы</button>
-                    <button class="px-5 py-2.5 text-gray-900 font-normal text-sm rounded-full border border-[#F2F0FE] hover:bg-gray-300 transition-colors">Разработка</button>
-                    <button class="px-5 py-2.5 text-gray-900 font-normal text-sm rounded-full border border-[#F2F0FE] hover:bg-gray-300 transition-colors">Дизайн</button>
-                    <button class="px-5 py-2.5 text-gray-900 font-normal text-sm rounded-full border border-[#F2F0FE] hover:bg-gray-300 transition-colors">Аудио, видео монтаж</button>
-                    <button class="px-5 py-2.5 text-gray-900 font-normal text-sm rounded-full border border-[#F2F0FE] hover:bg-gray-300 transition-colors">SEO и оптимизация</button>
-                    <button class="px-5 py-2.5 text-gray-900 font-normal text-sm rounded-full border border-[#F2F0FE] hover:bg-gray-300 transition-colors">Бизнес и жизнь</button>
-                    <button class="px-5 py-2.5 text-gray-900 font-normal text-sm rounded-full border border-[#F2F0FE] hover:bg-gray-300 transition-colors">Соцсети и реклама</button>
-                    <button class="px-5 py-2.5 text-[#FBA457] font-normal text-sm rounded-full border border-[#FBA457] bg-transparent hover:bg-orange-400 hover:text-amber-50 transition-colors">Все категории</button>
+                <div class="sponsor">
+                    Sponsored by:
+                    <div class="icons">
+                        <img src="./img/paypal.png" alt="PayPal">
+                        <img src="./img/google.png" alt="Google">
+                        <img src="./img/dropbox.png" alt="Dropbox">
+                    </div>
                 </div>
             </div>
 
-            <div class="relative max-w-[500px] w-full">
-                <img src="./img/hero.png" alt="Hero Image" class="w-full" />
-            </div>
-        </div>
-    </section>
-
-    <section class="bg-[#F6FAFD] py-20 px-5 md:px-0">
-        <div class="container mx-auto">
-            <h2 class="text-2xl font-bold text-dark mb-10">Актуальные ворки</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <div class="bg-[#F6FAFD] border border-[#F2F0FE] rounded-xl p-5 hover:transform hover:-translate-y-1 transition-all duration-300 hover:shadow-2xl">
-                    <div class="flex items-center gap-5 mb-5">
-                        <div class="w-11 h-11 rounded-full overflow-hidden flex-shrink-0">
-                            <img src="./img/Ellipse%2054.svg" alt="Avatar" class="w-full h-full object-cover" />
-                        </div>
-                        <h3 class="text-lg font-semibold text-dark">Сделать дизайн<br> интернет-магазина</h3>
-                    </div>
-                    <p class="text-sm text-gray-900 mb-5">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam sed leo at hendrerit dictum diam, enim. Dolor in imperdiet ultrices mauris. Est vitae vulputate est nec cras. Turpis nunc ornare nulla neque, interdum. At pharetra consectetur nec est convallis...
-                    </p>
-                    <a href="#" class="block w-full py-2.5 text-center border border-[#1DBF73] text-[#1DBF73] hover:bg-[#1DBF73] hover:text-white transition-all rounded-full font-medium text-sm">Посмотреть</a>
-                </div>
-                <div class="bg-[#F6FAFD] border border-[#F2F0FE] rounded-xl p-5 hover:transform hover:-translate-y-1 transition-all duration-300 hover:shadow-2xl">
-                    <div class="flex items-center gap-5 mb-5">
-                        <div class="w-11 h-11 rounded-full overflow-hidden flex-shrink-0">
-                            <img src="./img/Ellipse%2054%20(1).svg" alt="Avatar" class="w-full h-full object-cover" />
-                        </div>
-                        <h3 class="text-lg font-semibold text-dark">Верстка landing page</h3>
-                    </div>
-                    <p class="text-sm text-gray-900 mb-5">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam sed leo at hendrerit dictum diam, enim. Dolor in imperdiet ultrices mauris. Est vitae vulputate est nec cras. Turpis nunc ornare nulla neque, interdum. At pharetra consectetur nec est convallis...
-                    </p>
-                    <a href="#" class="block w-full py-2.5 text-center bg-[#1DBF73] text-white rounded-full font-medium text-sm">Посмотреть</a>
-                </div>
-                <div class="bg-[#F6FAFD] border border-[#F2F0FE] rounded-xl p-5 hover:transform hover:-translate-y-1  transition-all duration-300 hover:shadow-2xl">
-                    <div class="flex items-center gap-5 mb-5">
-                        <div class="w-11 h-11 rounded-full overflow-hidden flex-shrink-0">
-                            <img src="./img/Ellipse%2054%20(2).svg" alt="Avatar" class="w-full h-full object-cover" />
-                        </div>
-                        <h3 class="text-lg font-semibold text-dark">Сделать дизайн сайта-каталога и посадить на какой нибудь ко...</h3>
-                    </div>
-                    <p class="text-sm text-gray-900 mb-5">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam sed leo at hendrerit dictum diam, enim. Dolor in imperdiet ultrices mauris. Est vitae vulputate est nec cras. Turpis nunc ornare nulla neque, interdum. At pharetra consectetur nec est convallis...
-                    </p>
-                    <a href="#" class="block w-full py-2.5 text-center border border-[#1DBF73] text-[#1DBF73] hover:bg-[#1DBF73] hover:text-white transition-all rounded-full font-medium text-sm">Посмотреть</a>
-                </div>
-                <div class="bg-[#F6FAFD] border border-[#F2F0FE] rounded-xl p-5 hover:transform hover:-translate-y-1  transition-all duration-300 hover:shadow-2xl">
-                    <div class="flex items-center gap-5 mb-5">
-                        <div class="w-11 h-11 rounded-full overflow-hidden flex-shrink-0">
-                            <img src="./img/Ellipse%2054%20(3).svg" alt="Avatar" class="w-full h-full object-cover" />
-                        </div>
-                        <h3 class="text-lg font-semibold text-dark">Продвижение Instagram</h3>
-                    </div>
-                    <p class="text-sm text-gray-900 mb-5">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam sed leo at hendrerit dictum diam, enim. Dolor in imperdiet ultrices mauris. Est vitae vulputate est nec cras. Turpis nunc ornare nulla neque, interdum. At pharetra consectetur nec est convallis...
-                    </p>
-                    <a href="#" class="block w-full py-2.5 text-center border border-[#1DBF73] text-[#1DBF73] hover:bg-[#1DBF73] hover:text-white transition-all rounded-full font-medium text-sm">Посмотреть</a>
-                </div>
-                <div class="bg-[#F6FAFD] border border-[#F2F0FE] transition-all duration-300 hover:shadow-2xl rounded-xl p-5 hover:transform hover:-translate-y-1">
-                    <div class="flex items-center gap-5 mb-5">
-                        <div class="w-11 h-11 rounded-full overflow-hidden flex-shrink-0">
-                            <img src="./img/Ellipse%2054%20(4).svg" alt="Avatar" class="w-full h-full object-cover" />
-                        </div>
-                        <h3 class="text-lg font-semibold text-dark">Срочно! Нужен веб дизайнер!</h3>
-                    </div>
-                    <p class="text-sm text-gray-900 mb-5">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam sed leo at hendrerit dictum diam, enim. Dolor in imperdiet ultrices mauris. Est vitae vulputate est nec cras. Turpis nunc ornare nulla neque, interdum. At pharetra consectetur nec est convallis...
-                    </p>
-                    <a href="#" class="block w-full py-2.5 text-center border border-[#1DBF73] text-[#1DBF73] hover:bg-[#1DBF73] hover:text-white transition-all rounded-full font-medium text-sm">Посмотреть</a>
-                </div>
-                <div class="bg-[#F2F0FE] rounded-xl flex  transition-all duration-300 hover:shadow-2xl items-center justify-center">
-                    <h3 class="text-lg font-semibold text-[#1DBF73] text-center py-[124px]">Смотреть все ворки</h3>
-                </div>
+            <div class="right">
+                <img class="phone" src="./img/iPhone.png" alt="App screenshot">
             </div>
         </div>
-    </section>
+    </header>
+</div>
 
-    <section class="bg-[#F6FAFD] py-20 px-5 md:px-0">
-        <div class="container mx-auto">
-            <h2 class="text-2xl font-bold text-dark mb-10">Топ фрилансеров</h2>
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-                <div class="bg-[#F6FAFD] border border-[#F2F0FE] rounded-xl p-5 flex flex-col transition-all duration-300 hover:shadow-2xl hover:transform hover:-translate-y-1">
-                    <div class="flex gap-4 mb-4">
-                        <div class="w-[150px] h-[150px] rounded-full overflow-hidden flex-shrink-0">
-                            <img src="./img/Marina.svg" alt="Марина Королёва" class="w-full h-full object-cover" />
-                        </div>
-                        <div class="flex-1">
-                            <h3 class="text-base font-medium text-gray-900 mb-1">Марина Королёва</h3>
-                            <p class="text-orange-500 font-medium mb-1">Разработчик PHP</p>
-                            <p class="text-sm font-medium text-gray-900 mb-1.5">Выполнено проектов: 65</p>
-                            <div><img src="./img/rating.svg" alt="Rating" /></div>
-                        </div>
-                    </div>
-                    <a href="#" class="mt-auto py-2.5 text-center bg-[#1DBF73] text-white  rounded-full font-medium text-sm">Написать</a>
+<section class="features-section">
+    <div class="section-header">
+        <h2>QUALITY FEATURES</h2>
+        <h1>Meet exciting feature of app</h1>
+    </div>
+
+    <div class="features-grid">
+        <div class="feature-card">
+            <div class="icon-box icon-green">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 31" fill="none">
+                    <path d="M49.8932 27.142L49.7742 23.407C49.7653 23.0955 49.695 22.7887 49.5673 22.5043C49.4396 22.22 49.257 21.9636 49.0301 21.7499C48.8031 21.5363 48.5362 21.3695 48.2447 21.2592C47.9532 21.1489 47.6428 21.0971 47.3312 21.107L46.8243 21.122C45.8697 17.0296 43.7248 13.3114 40.6602 10.4361L40.6282 10.4061C38.7391 8.62101 36.5401 7.19561 34.1392 6.2L40.6883 6.00005C41.0639 6.96842 41.7699 7.77269 42.6815 8.27056C43.593 8.76842 44.6513 8.92776 45.669 8.72038C46.6867 8.51301 47.5983 7.95222 48.2424 7.13738C48.8864 6.32253 49.2216 5.30611 49.1883 4.26799C49.1523 3.10039 48.6549 1.99472 47.8052 1.19304C47.3851 0.794861 46.8898 0.484536 46.3482 0.280199C45.8066 0.0758629 45.2298 -0.0184401 44.6513 0.00297751C43.4853 0.0366032 42.3803 0.531974 41.5793 1.38005C41.1321 1.85686 40.7953 2.42633 40.5932 3.04802L28.8022 3.40105L28.7892 3.00102C28.7805 2.68941 28.7102 2.3826 28.5826 2.09819C28.4549 1.81378 28.2723 1.55737 28.0454 1.34368C27.8184 1.12998 27.5515 0.963236 27.26 0.852953C26.9684 0.742671 26.6578 0.690978 26.3463 0.700976L22.5722 0.806078C22.2613 0.814469 21.955 0.884224 21.6712 1.01152C21.3874 1.13882 21.1316 1.32114 20.9185 1.54778C20.7055 1.77441 20.5394 2.04094 20.4299 2.33208C20.3203 2.62321 20.2694 2.93319 20.2802 3.24407L20.2933 3.64397L8.50226 3.99797C8.12668 3.0296 7.42065 2.22533 6.5091 1.72746C5.59754 1.2296 4.53917 1.07026 3.52142 1.27764C2.50368 1.48502 1.59213 2.0458 0.94806 2.86064C0.303989 3.67549 -0.0310096 4.69191 0.00225965 5.73003C0.0345227 6.76638 0.431744 7.75802 1.12384 8.53008C1.81594 9.30213 2.75842 9.80495 3.7851 9.94988C4.81177 10.0948 5.85665 9.8725 6.73541 9.32219C7.61418 8.77188 8.27033 7.92899 8.5882 6.94206L15.1373 6.74199C12.0846 8.2366 9.43075 10.4353 7.39447 13.1568C5.35819 15.8783 3.99769 19.0447 3.42523 22.3951L2.79523 22.414C2.16613 22.4341 1.57076 22.703 1.13959 23.1615C0.708415 23.6201 0.476709 24.2309 0.495302 24.86L0.614198 28.61C0.62299 28.9216 0.693215 29.2285 0.820863 29.5129C0.948512 29.7973 1.13112 30.0537 1.35809 30.2674C1.58507 30.4811 1.85203 30.6478 2.14362 30.7581C2.4352 30.8684 2.74561 30.9201 3.05719 30.9101L6.80829 30.798C7.4373 30.7776 8.03257 30.5087 8.46369 30.0502C8.8948 29.5917 9.12654 28.9811 9.10822 28.352L8.9892 24.601C8.98054 24.2893 8.91038 23.9825 8.78278 23.698C8.65517 23.4136 8.47267 23.1571 8.24567 22.9434C8.01866 22.7297 7.75166 22.5629 7.46002 22.4527C7.16838 22.3425 6.85782 22.2909 6.54621 22.3011H6.43829C7.16178 18.7883 8.88921 15.561 11.4111 13.0109C13.9329 10.4608 17.1407 8.69752 20.6452 7.93498C20.7693 8.20215 20.9443 8.44263 21.1602 8.64299C21.3873 8.85676 21.6544 9.02354 21.9461 9.13371C22.2379 9.24389 22.5486 9.29539 22.8603 9.28508L26.6113 9.17302C27.0703 9.15848 27.5153 9.01085 27.892 8.74809C28.2688 8.48534 28.561 8.11882 28.7332 7.69304C32.2827 8.24384 35.5969 9.81063 38.2752 12.2041C40.9535 14.5977 42.8815 17.7156 43.8262 21.1811L43.5953 21.188C42.9663 21.2084 42.371 21.4774 41.9399 21.9358C41.5088 22.3943 41.2769 23.005 41.2952 23.6341L41.4142 27.3841C41.423 27.6957 41.4933 28.0025 41.6209 28.2869C41.7486 28.5713 41.9312 28.8277 42.1581 29.0414C42.3851 29.2551 42.652 29.4219 42.9435 29.5322C43.2351 29.6424 43.5457 29.694 43.8572 29.684L47.6082 29.5721C47.918 29.5632 48.223 29.4931 48.5057 29.366C48.7883 29.2389 49.0431 29.0574 49.2554 28.8316C49.4677 28.6058 49.6333 28.3404 49.7427 28.0505C49.8522 27.7605 49.9034 27.4518 49.8932 27.142ZM6.1402 27.9001L3.51129 27.9791L3.42719 25.35L6.05621 25.271L6.1402 27.9001ZM44.7232 2.93999C45.0109 2.93182 45.2946 3.00917 45.5384 3.16216C45.7822 3.31514 45.9753 3.53699 46.0931 3.79961C46.2109 4.06223 46.2481 4.3538 46.2003 4.63762C46.1524 4.92144 46.0215 5.18477 45.824 5.39421C45.6266 5.60365 45.3715 5.74984 45.091 5.81438C44.8105 5.87891 44.5172 5.85887 44.2481 5.75676C43.979 5.65466 43.7461 5.47513 43.579 5.24077C43.4119 5.00641 43.3181 4.72768 43.3093 4.43999C43.3039 4.24851 43.3364 4.05791 43.4051 3.87908C43.4737 3.70024 43.5772 3.53671 43.7093 3.398C43.9744 3.11855 44.3383 2.95412 44.7232 2.93999ZM4.44025 7.07805C4.15253 7.08622 3.86887 7.00887 3.62506 6.85588C3.38126 6.7029 3.18829 6.48118 3.0705 6.21855C2.9527 5.95593 2.91532 5.66424 2.9632 5.38042C3.01108 5.0966 3.14198 4.83327 3.33942 4.62383C3.53685 4.41438 3.79195 4.2682 4.07245 4.20366C4.35295 4.13913 4.64636 4.15917 4.91547 4.26128C5.18458 4.36338 5.41732 4.54303 5.58441 4.77739C5.75151 5.01175 5.84537 5.29036 5.85419 5.57805C5.86005 5.76957 5.82817 5.9603 5.76019 6.13945C5.69222 6.3186 5.58951 6.48257 5.45807 6.622C5.32663 6.76142 5.16903 6.87366 4.9942 6.95207C4.81937 7.03049 4.63081 7.07359 4.43927 7.07903L4.44025 7.07805ZM23.3133 6.35906L23.2292 3.73003L25.8582 3.65105L25.9002 4.95806L25.9422 6.26506L23.3133 6.35906ZM44.3193 26.747L44.2353 24.118L46.8642 24.0401L46.9483 26.669L44.3193 26.747Z" fill="#40975F"/>
+                </svg>
+            </div>
+            <h3>Vector Editing</h3>
+            <p>Get your blood tests delivered at home collect a sample from the your blood tests.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="icon-box icon-blue">
+                <svg width="46" height="46" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                    <rect width="46" height="46" fill="url(#pattern0_3734_16541)"/>
+                    <defs>
+                        <pattern id="pattern0_3734_16541" patternContentUnits="objectBoundingBox" width="1" height="1">
+                            <use xlink:href="#image0_3734_16541" transform="scale(0.0217391)"/>
+                        </pattern>
+                        <image id="image0_3734_16541" width="46" height="46" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAAABHNCSVQICAgIfAhkiAAABNJJREFUaIHt2WuoXcUVB/DfObm+qoiKWnzUB3gnRktBpaaUfqgKaowaRVExWNE7ShWbKKmmFvqtHxSUxvhAcdQgiiBEa33EZ3wgVFtfVKxl1A8afAUt8UHV1uT0w94nd+fcfe4995x7ckH8w4a115o18z9z1qw9a6bRarWEaHcswxnYHk/g2py8bhYRon1KXiegiYdwXU7ebYyOtfYoFUd2+P0bC3Lyt63KtkSI5uMuHNRhehsnjOC3JpKG3bAyRL8fIr8NOXmli+14E0krdX9sjI613sV+Q6M2OVpYlpM/dRpC1MRVuLzG7/0RRUzPFhoqkxain+AcLM/JJlwRohau6PDbZkSxEBd36Xgdbu+D0IH4VSk/i2e6tFuPu0vSh2M1DsDuIbogJ9/mZHmIvsEfKn7vNEbHWofiOUVMd+LcnNw5XdYhOhIvlq9X5uSqKdofjKewd0V9W05ipc3Vxmf+lGZO3sBCPF9xegfn90O6xE4VedJQDNE8rOkgDWMhurX9kpPlWKFYEw+MlMoXQvS7CvlVObmjT9I9I0Q/xl8U4VGHGKL/YUkZNpe1Dc1Ko20r8sjM09wSIToEf1ash8lwEVaFuCWn6ktjhrl1RYjm4hHs36PL69hUVQxrZudU5Oq/KkRH4H78qMe+Yk5u61Q261rOAD6pyF+0hXKmV+ud9NI60gxpxnPyaohOVyy6O9mc8h7XO+klObm+9F2EnXFXTloMcRHmZHVbLlPeI3onfUlObix9D1csYop/cg3DC5XNKFPew7qnvE78pk26RPXDuE9bGGraC9EoHq0OOAlauDQnN3Toq9lkY1sY9ox/hn/22DbmZGWvHQ+FeIh2hJysV1RV3TZZbSzNaXqbuRknXqa8v4foYsjJBpyk2CXWYel0ZrqNbsS/mW5HEKIf4jHMw3UhuhBy8iVONnHml/RA+j91ym6Lc36IzuuB60c5FempxGLjn/ER3Byi7XOyMiefh+hUxQfoaFumvOOxV5cx5k2H+KLymRIhOjMn95avZ3eYG1gRok05uSEnG0K0GD/PyX2l/3Fs8eN7wkykw1ZJYC4OrbE3cH2INuLmnHxEQbrqP110I/5A+UyFD3PyaCkfY/Ki4SY8jX9VlTl5PEQLTB4qEwrmbsRf7KOQOGsK+2V4q85Q+fETEKKfmQbx7aYg0dn5IvyixvQpXsKKychNgR/UKQeO8RAtxD3GC5EvFBuqB7E2Jx8OOkYdBiIeogNxL3YoVStxTU7WDUpsKgw64xuNb3xuycnStiFEe2PPnLw24Bi1GOiTn5P3MB/H5OTXbX2I9sNf8XKIE3L7jGDgGM/Jm3izQz3X+NHaIYOOUYdhbWs3VuRvhzHA0CugYeF74lsb3wni1Q17X4XEkFDl9XVbaEKI9mf8JBSnheiorUSsK8rzmOod1IXlOYtmeSW3RlHUtnEEngjRsX2O+VVF/m8/HYQoKOrUkyrqX+LJEP10BFeqL4/m4JoQXdrHuIdV5LkhOrqPPpZhjxr9rri6MTrWWod9++h4NrG+iW1mm0UfmDOi2Dt3q+gzk188DRHnqy9OIDdGx1qjWKs+XE7NafNJ6VZFeef5LHbpMH2FE5s5eQsLFEe5HyjuHp/HKbNFGnLyDxyrOFP/AB8rs0xO1v4fJ5NM9PJxOEkAAAAASUVORK5CYII="/>
+                    </defs>
+                </svg>
+
+            </div>
+            <h3>Customize & Monitoring</h3>
+            <p>Get your blood tests delivered at home collect a sample from the your blood tests.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="icon-box icon-pink">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 57" fill="none">
+                    <path d="M27.243 57.006C27.197 57.006 27.152 57.006 27.106 57.006C25.1895 57.0047 23.2793 56.7839 21.413 56.348C21.1686 56.2905 20.957 56.1383 20.8246 55.9249C20.6923 55.7116 20.65 55.4545 20.707 55.21C20.7331 55.0887 20.7831 54.9738 20.8541 54.8721C20.9251 54.7703 21.0156 54.6837 21.1204 54.6173C21.2252 54.5509 21.3423 54.5061 21.4646 54.4855C21.5869 54.4648 21.7122 54.4687 21.833 54.4969C23.3066 54.8365 24.8096 55.0328 26.321 55.083V53.2059C26.3169 53.08 26.3381 52.9545 26.3835 52.8369C26.4288 52.7193 26.4974 52.6122 26.5851 52.5216C26.6727 52.4311 26.7776 52.359 26.8937 52.3098C27.0097 52.2606 27.1345 52.2354 27.2605 52.2354C27.3865 52.2354 27.5112 52.2606 27.6273 52.3098C27.7433 52.359 27.8483 52.4311 27.9359 52.5216C28.0236 52.6122 28.0921 52.7193 28.1375 52.8369C28.1828 52.9545 28.2041 53.08 28.2 53.2059V55.075C31.6351 54.9171 34.9916 53.9947 38.025 52.375L37.099 50.754C36.9731 50.5358 36.9385 50.2766 37.003 50.0331C37.0674 49.7895 37.2256 49.5813 37.443 49.454C37.5498 49.3915 37.6679 49.3508 37.7905 49.3345C37.9132 49.3181 38.0378 49.3263 38.1572 49.3586C38.2766 49.3909 38.3884 49.4466 38.4861 49.5226C38.5837 49.5985 38.6653 49.6932 38.726 49.801L39.649 51.4189C42.596 49.5247 45.0886 47.0035 46.949 44.035L45.349 43.101C45.132 42.9732 44.9742 42.7651 44.9098 42.5217C44.8454 42.2783 44.8796 42.0194 45.005 41.801C45.0658 41.6933 45.1474 41.5987 45.2451 41.5228C45.3427 41.447 45.4545 41.3913 45.5739 41.359C45.6932 41.3267 45.8179 41.3185 45.9405 41.3348C46.0631 41.3511 46.1812 41.3916 46.288 41.454L47.888 42.391C49.5166 39.2678 50.431 35.8218 50.565 32.302H48.716C48.464 32.302 48.2224 32.2018 48.0443 32.0237C47.8661 31.8455 47.766 31.6039 47.766 31.3519C47.766 31.1 47.8661 30.8583 48.0443 30.6802C48.2224 30.502 48.464 30.402 48.716 30.402H50.572C50.438 26.8828 49.5236 23.4374 47.895 20.3149L46.295 21.251C46.1529 21.3347 45.9909 21.379 45.826 21.379C45.6604 21.3788 45.4979 21.3347 45.3549 21.2512C45.2119 21.1678 45.0936 21.048 45.012 20.9039C44.8864 20.6858 44.8519 20.4271 44.916 20.1837C44.98 19.9403 45.1374 19.7321 45.354 19.604L46.954 18.671C45.0936 15.7022 42.601 13.1806 39.654 11.286L38.731 12.9039C38.6495 13.0483 38.5311 13.1685 38.3879 13.252C38.2447 13.3354 38.0818 13.3793 37.916 13.379C37.7511 13.3793 37.5892 13.3354 37.447 13.252C37.2299 13.1244 37.0718 12.9164 37.0072 12.673C36.9426 12.4296 36.9767 12.1705 37.102 11.952L38.029 10.33C34.9957 8.71013 31.6391 7.78776 28.204 7.63V9.50098C28.204 9.75028 28.1049 9.98937 27.9286 10.1656C27.7524 10.3419 27.5133 10.441 27.264 10.441C27.0147 10.441 26.7756 10.3419 26.5993 10.1656C26.423 9.98937 26.324 9.75028 26.324 9.50098V7.62402C26.048 7.63702 25.764 7.65498 25.456 7.67798L24.447 7.75598C23.5686 7.85858 22.6965 8.01013 21.835 8.20996C21.7141 8.23781 21.5889 8.24136 21.4667 8.22046C21.3444 8.19956 21.2275 8.15467 21.1228 8.08826C21.0181 8.02184 20.9275 7.93528 20.8565 7.83362C20.7855 7.73195 20.7353 7.61716 20.709 7.49597C20.652 7.25146 20.6943 6.99435 20.8267 6.78101C20.959 6.56766 21.1706 6.41557 21.415 6.35803C22.4135 6.12755 23.425 5.95754 24.444 5.849V4.74902H23.035C22.4137 4.73627 21.8221 4.48042 21.3872 4.0365C20.9523 3.59258 20.7087 2.99596 20.7087 2.37451C20.7087 1.75306 20.9523 1.15632 21.3872 0.712402C21.8221 0.268486 22.4137 0.0127512 23.035 0H31.492C32.1133 0.0127512 32.7049 0.268486 33.1398 0.712402C33.5747 1.15632 33.8182 1.75306 33.8182 2.37451C33.8182 2.99596 33.5747 3.59258 33.1398 4.0365C32.7049 4.48042 32.1133 4.73627 31.492 4.74902H30.083V5.88098C33.4884 6.2855 36.7742 7.38633 39.736 9.11499C39.756 9.12599 39.777 9.12399 39.796 9.13599C39.815 9.14799 39.825 9.16598 39.843 9.17798C41.4703 10.1363 42.9859 11.2727 44.362 12.566L46.381 10.527L45.052 9.18201L49.039 5.15198L53.025 9.18201L49.039 13.212L47.71 11.869L45.692 13.9089C46.973 15.304 48.0964 16.8359 49.042 18.4769C49.055 18.4939 49.072 18.5059 49.083 18.5239C49.094 18.5419 49.093 18.565 49.103 18.585C51.3174 22.4747 52.4819 26.8736 52.4819 31.3495C52.4819 35.8254 51.3174 40.2243 49.103 44.114C49.093 44.134 49.094 44.1549 49.083 44.174C49.072 44.193 49.044 44.223 49.026 44.249C46.8136 48.0788 43.6502 51.2727 39.842 53.522C39.824 53.534 39.814 53.552 39.795 53.563C39.7664 53.5773 39.737 53.59 39.707 53.601C35.9337 55.7976 31.651 56.9678 27.285 56.995C27.277 56.995 27.271 56.995 27.262 56.995C27.253 56.995 27.249 57.006 27.243 57.006ZM47.704 9.19202L49.034 10.537L50.362 9.19202L49.034 7.84802L47.704 9.19202ZM28.204 5.73096V2.86096H31.493C31.619 2.86096 31.7398 2.81088 31.8289 2.7218C31.9179 2.63272 31.968 2.51196 31.968 2.38599C31.968 2.26001 31.9179 2.13913 31.8289 2.05005C31.7398 1.96097 31.619 1.91101 31.493 1.91101H23.036C22.91 1.91101 22.7892 1.96097 22.7001 2.05005C22.6111 2.13913 22.561 2.26001 22.561 2.38599C22.561 2.51196 22.6111 2.63272 22.7001 2.7218C22.7892 2.81088 22.91 2.86096 23.036 2.86096H26.316V5.73096C26.429 5.72596 26.532 5.731 26.641 5.724C26.795 5.724 26.949 5.71094 27.103 5.71094H27.174H27.256C27.56 5.70594 27.872 5.71195 28.199 5.72595L28.204 5.73096ZM12.229 48.46C11.977 48.46 11.7354 48.3599 11.5573 48.1818C11.3791 48.0036 11.279 47.762 11.279 47.51C11.279 47.2581 11.3791 47.0164 11.5573 46.8383C11.7354 46.6601 11.977 46.5599 12.229 46.5599H18.806C19.0579 46.5599 19.2996 46.6601 19.4777 46.8383C19.6559 47.0164 19.756 47.2581 19.756 47.51C19.756 47.762 19.6559 48.0036 19.4777 48.1818C19.2996 48.3599 19.0579 48.46 18.806 48.46H12.229ZM6.591 41.8099C6.33905 41.8099 6.09741 41.7099 5.91925 41.5317C5.74109 41.3536 5.64099 41.1119 5.64099 40.86C5.64099 40.608 5.74109 40.3664 5.91925 40.1882C6.09741 40.0101 6.33905 39.91 6.591 39.91H18.807C19.059 39.91 19.3006 40.0101 19.4788 40.1882C19.6569 40.3664 19.757 40.608 19.757 40.86C19.757 41.1119 19.6569 41.3536 19.4788 41.5317C19.3006 41.7099 19.059 41.8099 18.807 41.8099H6.591ZM25.426 35.118C25.0837 34.7704 24.82 34.3532 24.6528 33.8949C24.4855 33.4366 24.4186 32.9477 24.4565 32.4613C24.4944 31.9749 24.6363 31.5023 24.8726 31.0754C25.1088 30.6486 25.434 30.2773 25.826 29.9869L37.991 21.087C38.1719 20.9554 38.3941 20.893 38.6171 20.9114C38.84 20.9297 39.049 21.0276 39.206 21.187C39.3644 21.3473 39.4613 21.5581 39.4796 21.7827C39.4978 22.0073 39.4364 22.2313 39.306 22.415L30.506 34.715C30.2235 35.1106 29.8579 35.4397 29.4349 35.6791C29.0118 35.9185 28.5416 36.0624 28.057 36.101C27.968 36.108 27.881 36.1119 27.793 36.1119C27.351 36.1115 26.9136 36.023 26.5063 35.8514C26.0991 35.6799 25.7301 35.4289 25.421 35.113L25.426 35.118ZM26.926 31.5229C26.6652 31.7127 26.4733 31.9823 26.3793 32.2908C26.2852 32.5993 26.2942 32.93 26.4048 33.2329C26.5154 33.5359 26.7216 33.7946 26.9922 33.97C27.2629 34.1453 27.5833 34.2278 27.905 34.205C28.1176 34.1879 28.324 34.1247 28.5096 34.0197C28.6953 33.9146 28.8558 33.7704 28.98 33.5969L34.347 26.0969L26.926 31.5229ZM0.950012 35.1589C0.698057 35.1589 0.456419 35.0589 0.278259 34.8807C0.1001 34.7026 0 34.4609 0 34.209C0 33.957 0.1001 33.7154 0.278259 33.5372C0.456419 33.3591 0.698057 33.259 0.950012 33.259H18.804C19.056 33.259 19.2976 33.3591 19.4758 33.5372C19.6539 33.7154 19.754 33.957 19.754 34.209C19.754 34.4609 19.6539 34.7026 19.4758 34.8807C19.2976 35.0589 19.056 35.1589 18.804 35.1589H0.950012ZM4.70898 28.51C4.45703 28.51 4.21539 28.4098 4.03723 28.2317C3.85907 28.0535 3.75897 27.8119 3.75897 27.5599C3.75897 27.308 3.85907 27.0663 4.03723 26.8882C4.21539 26.71 4.45703 26.61 4.70898 26.61H18.804C19.056 26.61 19.2976 26.71 19.4758 26.8882C19.6539 27.0663 19.754 27.308 19.754 27.5599C19.754 27.8119 19.6539 28.0535 19.4758 28.2317C19.2976 28.4098 19.056 28.51 18.804 28.51H4.70898ZM9.409 21.859C9.15704 21.859 8.9154 21.7588 8.73724 21.5807C8.55908 21.4025 8.45898 21.1609 8.45898 20.9089C8.45898 20.657 8.55908 20.4153 8.73724 20.2372C8.9154 20.059 9.15704 19.959 9.409 19.959H18.809C19.061 19.959 19.3026 20.059 19.4807 20.2372C19.6589 20.4153 19.759 20.657 19.759 20.9089C19.759 21.1609 19.6589 21.4025 19.4807 21.5807C19.3026 21.7588 19.061 21.859 18.809 21.859H9.409ZM14.109 15.209C13.8571 15.209 13.6154 15.1089 13.4373 14.9308C13.2591 14.7526 13.159 14.511 13.159 14.259C13.159 14.0071 13.2591 13.7654 13.4373 13.5873C13.6154 13.4091 13.8571 13.309 14.109 13.309H18.809C19.061 13.309 19.3026 13.4091 19.4807 13.5873C19.6589 13.7654 19.759 14.0071 19.759 14.259C19.759 14.511 19.6589 14.7526 19.4807 14.9308C19.3026 15.1089 19.061 15.209 18.809 15.209H14.109Z" fill="#FF4361"/>
+                </svg>
+            </div>
+            <h3>Quality & short-period</h3>
+            <p>Get your blood tests delivered at home collect a sample from the your blood tests.</p>
+        </div>
+    </div>
+</section>
+
+<section class="analytics-section">
+    <div class="analytics-container">
+        <div class="phone-block">
+            <img
+                    src="./img/phone.png"
+                    alt="Analytics Dashboard on iPhone"
+                    class="phone-img"
+            />
+        </div>
+
+        <div class="text-block9">
+            <span class="section-tag9">CORE FEATURES</span>
+            <h2 class="section-title9">
+                Smart Jackpots<br />
+                that you may love this<br />
+                anytime & anywhere
+            </h2>
+
+            <div class="feature-item9">
+                <div class="feature-icon9">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon9" width="24" height="21" viewBox="0 0 24 21" fill="none">
+                        <path d="M8.90625 14.1533C8.90631 14.3856 8.99038 14.5866 9.1582 14.7568C9.32605 14.9261 9.5251 15.0107 9.75488 15.0107H13.9961C14.2254 15.0106 14.4241 14.9259 14.5918 14.7568C14.7595 14.5866 14.8437 14.3856 14.8438 14.1533V12.0088H23.75V18.4424C23.7499 19.0313 23.5423 19.5365 23.127 19.9561C22.7118 20.376 22.2127 20.5859 21.6299 20.5859H2.12109C1.53793 20.5859 1.03827 20.3761 0.623047 19.9561C0.207733 19.5365 6.3392e-05 19.0313 0 18.4424V12.0088H8.90625V14.1533ZM13.5713 13.7236H10.1787V12.0088H13.5713V13.7236ZM15.6924 0C16.0454 5.40761e-05 16.3457 0.125789 16.5928 0.375C16.8403 0.625681 16.9639 0.929577 16.9639 1.28711V3.43066H21.6299C22.2128 3.43072 22.7118 3.64107 23.127 4.06152C23.5423 4.48072 23.75 4.98534 23.75 5.5752V10.7217H0V5.5752C4.02097e-05 4.98535 0.207715 4.48071 0.623047 4.06152C1.03828 3.64098 1.53791 3.43066 2.12109 3.43066H6.78613V1.28711C6.78613 0.929577 6.9098 0.625254 7.15723 0.375C7.40463 0.125671 7.70524 0 8.05859 0H15.6924ZM8.48242 1.71582V3.43066H15.2676V1.71582H8.48242Z" fill="#FF4550"/>
+                    </svg>
                 </div>
-                <div class="bg-[#F6FAFD] border border-[#F2F0FE] rounded-xl p-5 flex flex-col transition-all duration-300 hover:shadow-2xl hover:transform hover:-translate-y-1">
-                    <div class="flex gap-4 mb-4">
-                        <div class="w-[150px] h-[150px] rounded-full overflow-hidden flex-shrink-0">
-                            <img src="./img/Semen.svg" alt="Семён Сергеев" class="w-full h-full object-cover" />
-                        </div>
-                        <div class="flex-1">
-                            <h3 class="text-base font-medium text-gray-900 mb-1">Семён Сергеев</h3>
-                            <p class="text-orange-500 font-medium mb-1">Копирайтер</p>
-                            <p class="text-sm font-medium text-gray-900 mb-1.5">Выполнено проектов: 104</p>
-                            <div><img src="./img/rating1.svg" alt="Rating" /></div>
-                        </div>
-                    </div>
-                    <a href="#" class="mt-auto py-2.5 text-center border border-[#1DBF73] text-[#1DBF73] hover:bg-[#1DBF73] hover:text-white transition-all rounded-full font-medium text-sm">Написать</a>
-                </div>
-                <div class="bg-[#F6FAFD] border border-[#F2F0FE] rounded-xl p-5 flex flex-col hover:transform hover:-translate-y-1 transition-all duration-300 hover:shadow-2xl">
-                    <div class="flex gap-4 mb-4">
-                        <div class="w-[150px] h-[150px] rounded-full overflow-hidden flex-shrink-0">
-                            <img src="./img/Angelina.svg" alt="Ангелина Сорокина" class="w-full h-full object-cover" />
-                        </div>
-                        <div class="flex-1">
-                            <h3 class="text-base font-medium text-gray-900 mb-1">Ангелина Сорокина</h3>
-                            <p class="text-orange-500 font-medium mb-1">Дизайнер сайтов</p>
-                            <p class="text-sm font-medium text-gray-900 mb-1.5">Выполнено проектов: 25</p>
-                            <div><img src="./img/rating2.svg" alt="Rating" /></div>
-                        </div>
-                    </div>
-                    <a href="#" class="mt-auto py-2.5 text-center border border-[#1DBF73] text-[#1DBF73] hover:bg-[#1DBF73] hover:text-white transition-all rounded-full font-medium text-sm">Написать</a>
-                </div>
-                <div class="bg-[#F6FAFD] border border-[#F2F0FE] rounded-xl p-5 flex flex-col hover:transform hover:-translate-y-1 transition-all duration-300 hover:shadow-2xl">
-                    <div class="flex gap-4 mb-4">
-                        <div class="w-[150px] h-[150px] rounded-full overflow-hidden flex-shrink-0">
-                            <img src="./img/Nikita.svg" alt="Никита Зайцев" class="w-full h-full object-cover" />
-                        </div>
-                        <div class="flex-1">
-                            <h3 class="text-base font-medium text-gray-900 mb-1">Никита Зайцев</h3>
-                            <p class="text-orange-500 font-medium mb-1">Маркетолог</p>
-                            <p class="text-sm font-medium text-gray-900 mb-1.5">Выполнено проектов: 144</p>
-                            <div><img src="./img/rating1.svg" alt="Rating" /></div>
-                        </div>
-                    </div>
-                    <a href="#" class="mt-auto py-2.5 text-center border border-[#1DBF73] text-[#1DBF73] hover:bg-[#1DBF73] hover:text-white transition-all rounded-full font-medium text-sm">Написать</a>
-                </div>
-                <div class="bg-[#F6FAFD] border border-[#F2F0FE] rounded-xl p-5 flex flex-col hover:transform hover:-translate-y-1 transition-all duration-300 hover:shadow-2xl">
-                    <div class="flex gap-4 mb-4">
-                        <div class="w-[150px] h-[150px] rounded-full overflow-hidden flex-shrink-0">
-                            <img src="./img/Natalia.svg" alt="Наталья Захарова" class="w-full h-full object-cover" />
-                        </div>
-                        <div class="flex-1">
-                            <h3 class="text-base font-medium text-gray-900 mb-1">Наталья Захарова</h3>
-                            <p class="text-orange-500 font-medium mb-1">Motion дизайнер</p>
-                            <p class="text-sm font-medium text-gray-900 mb-1.5">Выполнено проектов: 71</p>
-                            <div><img src="./img/rating2.svg" alt="Rating" /></div>
-                        </div>
-                    </div>
-                    <a href="#" class="mt-auto py-2.5 text-center border border-[#1DBF73] text-[#1DBF73] hover:bg-[#1DBF73] hover:text-white transition-all rounded-full font-medium text-sm">Написать</a>
-                </div>
-                <div class="bg-[#F2F0FE] rounded-xl flex items-center justify-center transition-all duration-300 hover:shadow-2xl">
-                    <a href="#" class="text-[#1DBF73] font-semibold text-base">Посмотреть всех ТОП фрилансеров</a>
+                <div class="feature-content9">
+                    <h3 class="feature-title9">Smart Features</h3>
+                    <p class="feature-desc9">
+                        Get your blood tests delivered at let home collect <br>
+                        sample from the victory of the managments.
+                        <br> your blood tests.
+                    </p>
                 </div>
             </div>
-        </div>
-    </section>
 
-    <section class="bg-[#F6FAFD] py-20 px-5 md:px-0">
-        <div class="container mx-auto text-left">
-            <h2 class="text-2xl font-bold text-gray-900 mb-2">Как решать задачи на WorkTap?</h2>
-            <p class="text-gray-600 mb-10">Идеально подходит для бизнеса и частных лиц</p>
+            <div class="feature-item">
+                <div class="feature-icon1">
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
-                <div class="max-w-[400px] ">
-                    <div class="w-[83px] h-[83px] mb-5">
-                        <img src="./img/service.svg" alt="Выберите услугу" class="w-full h-full object-contain" />
-                    </div>
-                    <h3 class="text-lg font-semibold text-gray-900 mb-5">Выберите услугу</h3>
-                    <p class="text-sm text-gray-700 leading-relaxed">
-                        В супермаркете WorkTap представлен широкий выбор услуг от квалифицированных специалистов.
-                    </p>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon9" width="30" height="20" viewBox="0 0 30 20" fill="none">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M28.1391 6.22265C28.1436 6.30353 28.1377 6.38568 28.1175 6.46826L26.3107 13.7248C26.2195 14.09 25.8932 14.3474 25.5181 14.3496L14.6774 14.4045C14.676 14.4045 14.6747 14.4045 14.6732 14.4045H3.83252C3.45534 14.4045 3.12673 14.1461 3.03569 13.7788L1.22889 6.49463C1.20802 6.41036 1.20207 6.32566 1.20732 6.24266C0.508345 6.02177 0 5.36502 0 4.59123C0 3.63571 0.773617 2.85892 1.72463 2.85892C2.67564 2.85892 3.44926 3.63571 3.44926 4.59123C3.44926 5.12879 3.20384 5.60976 2.8196 5.92812L5.08168 8.2163C5.65345 8.79471 6.44673 9.1267 7.25832 9.1267C8.21804 9.1267 9.13301 8.66874 9.70922 7.90217L13.4269 2.95597C13.1146 2.64271 12.9211 2.20984 12.9211 1.7323C12.9211 0.777186 13.6948 -4.89945e-09 14.6458 -4.89945e-09C15.5968 -4.89945e-09 16.3704 0.777186 16.3704 1.7323C16.3704 2.19539 16.1873 2.61547 15.8913 2.9266C15.8923 2.92788 15.8936 2.92917 15.8945 2.93043L19.5851 7.89027C20.1612 8.66406 21.0794 9.1267 22.0418 9.1267C22.8609 9.1267 23.6312 8.80622 24.2103 8.22481L26.4866 5.93876C26.0943 5.62082 25.8423 5.13562 25.8423 4.59123C25.8423 3.63571 26.616 2.85892 27.567 2.85892C28.518 2.85892 29.2917 3.63571 29.2917 4.59123C29.2917 5.34416 28.8092 5.98515 28.1391 6.22265ZM26.1344 16.988C26.1344 16.5331 25.7666 16.1636 25.3131 16.1636H4.0698C3.61624 16.1636 3.24849 16.5331 3.24849 16.988V18.9672C3.24849 19.4231 3.61624 19.7921 4.0698 19.7921H25.3131C25.7666 19.7921 26.1344 19.4231 26.1344 18.9672V16.988Z" fill="#FE5868"/>
+                    </svg>
                 </div>
-
-                <div class="max-w-[400px]">
-                    <div class="w-[83px] h-[83px] mb-5">
-                        <img src="./img/pay.svg" alt="Оплатите" class="w-full h-full object-contain" />
-                    </div>
-                    <h3 class="text-lg font-semibold text-gray-900 mb-5">Оплатите</h3>
-                    <p class="text-sm text-gray-700 leading-relaxed">
-                        Деньги будут перечислены продавцу после того, как он выполнит работу, и вы её одобрите.
-                    </p>
-                </div>
-
-                <div class="max-w-[400px]">
-                    <div class="w-[83px] h-[83px] mb-5">
-                        <img src="./img/result.svg" alt="Получите результат" class="w-full h-full object-contain" />
-                    </div>
-                    <h3 class="text-lg font-semibold text-gray-900 mb-5">Получите результат</h3>
-                    <p class="text-sm text-gray-700 leading-relaxed">
-                        Наш супермаркет гарантирует вам возврат средств в полном объёме в случае невыполнения заказа.
+                <div class="feature-content">
+                    <h3 class="feature-title">Secure Contents</h3>
+                    <p class="feature-desc">
+                        Get your blood tests delivered at let home collect <br>
+                        sample from the victory of the managments.
+                        <br> your blood tests.
                     </p>
                 </div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <section class="relative bg-gradient-to-r from-[#E2A401] via-[#E6A901] to-[#EFB400] py-20 px-5 overflow-hidden">
-        <div class="container m-auto flex items-center justify-between">
-            <div class="items-start justify-start z-10 max-w-3xl">
-                <h2 class="text-2xl font-bold text-white mb-8">Как WorkTap помогает бизнесу?</h2>
+<section class="features-section">
+    <div class="features-container">
+        <div class="section-header">
+            <span class="section-tag">QUALITY FEATURES</span>
+            <h1 class="section-title">Meet exciting feature of app</h1>
+        </div>
 
-                <div class="flex flex-col gap-4 mb-6">
-                    <div class="flex items-center gap-3 bg-white text-gray-900 p-3.5 rounded-xl font-medium">
-                        <img src="./img/credit-card.svg" alt="Карта компании" class="w-8 h-8 flex-shrink-0" />
-                        <span>Оплачивайте с р/с или карты компании</span>
-                    </div>
-                    <div class="flex items-center gap-3 bg-white text-gray-900 p-3.5 rounded-xl font-medium">
-                        <img src="./img/money.svg" alt="Экономия бюджета" class="w-8 h-8 flex-shrink-0" />
-                        <span>Экономьте до 87% бюджета на фрилансе</span>
-                    </div>
-                    <div class="flex items-center gap-3 bg-white text-gray-900 p-3.5 rounded-xl font-medium">
-                        <img src="./img/clock.svg" alt="Экономия времени" class="w-8 h-8 flex-shrink-0" />
-                        <span>Экономьте до 75% времени на решении фриланс задач</span>
-                    </div>
+        <div class="features-grid">
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="feature-icon icon-pink">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="27" height="33" viewBox="0 0 27 33" fill="none">
+                        <path d="M2.77628 32.9939C2.41211 32.9937 2.05156 32.9217 1.71524 32.782C1.37892 32.6423 1.07344 32.4378 0.816284 32.1799C0.558771 31.9234 0.354414 31.6186 0.214905 31.283C0.0753957 30.9473 0.00348867 30.5874 0.0032959 30.2239C0.00365168 29.8599 0.0758141 29.4996 0.215668 29.1636C0.355521 28.8276 0.560319 28.5226 0.818298 28.2659C1.07552 28.0081 1.38101 27.8035 1.71732 27.6638C2.05362 27.5241 2.41414 27.4522 2.77829 27.4519H3.80228C3.661 26.1915 3.83593 24.9158 4.31128 23.74C4.89828 22.457 5.97729 21.4459 7.86829 20.2029C8.19529 19.9879 8.45729 19.8219 8.71829 19.6589C10.1863 18.7329 11.7473 17.7468 11.7473 16.7588C11.7473 15.7708 10.1853 14.7879 8.71829 13.8589C8.45629 13.6949 8.19429 13.5299 7.86829 13.3149C5.90529 12.0249 4.81328 10.924 4.24228 9.54297C3.7834 8.26273 3.63166 6.8926 3.79929 5.54297H2.77429C2.41009 5.54301 2.04945 5.47099 1.7131 5.3313C1.37675 5.19161 1.07132 4.98704 0.814301 4.729C0.556243 4.4725 0.351448 4.16749 0.2117 3.83154C0.0719532 3.4956 0 3.13534 0 2.77148C0 2.40763 0.0719532 2.04737 0.2117 1.71143C0.351448 1.37548 0.556243 1.07047 0.814301 0.813965C1.07062 0.556094 1.37535 0.351365 1.71103 0.21167C2.04671 0.0719751 2.40671 0.000105096 2.77029 0H24.2233C24.5869 0.000214594 24.9468 0.0722255 25.2825 0.211914C25.6181 0.351603 25.9229 0.556183 26.1793 0.813965C26.4374 1.07072 26.6423 1.37596 26.7821 1.71216C26.9219 2.04835 26.9938 2.40885 26.9938 2.77295C26.9938 3.13705 26.9219 3.49755 26.7821 3.83374C26.6423 4.16993 26.4374 4.47517 26.1793 4.73193C25.9223 4.98997 25.6168 5.19478 25.2805 5.33447C24.9441 5.47416 24.5835 5.54594 24.2193 5.5459H23.2023C23.3703 6.89545 23.2189 8.26558 22.7603 9.5459C22.1893 10.9269 21.0973 12.0279 19.1343 13.3179C18.8023 13.5379 18.5443 13.6988 18.2833 13.8628C16.8163 14.7878 15.2543 15.7739 15.2543 16.7629C15.2543 17.7519 16.8173 18.7338 18.2863 19.6628C18.6203 19.8728 18.9563 20.0859 19.1353 20.2039C21.0283 21.4489 22.1113 22.4379 22.6993 23.7119C23.1791 24.8963 23.3511 26.183 23.1993 27.4519H24.2243C24.9597 27.4526 25.6648 27.7454 26.1843 28.2659C26.4424 28.5225 26.6473 28.8276 26.7874 29.1636C26.9274 29.4996 26.9997 29.8599 27.0003 30.2239C26.999 30.9592 26.7063 31.6639 26.1863 32.1838C25.6664 32.7038 24.9616 32.9965 24.2263 32.9978L2.77628 32.9939ZM2.77628 31.0149H24.2293C24.4406 31.0149 24.6433 30.9314 24.7932 30.7825C24.9431 30.6335 25.028 30.4313 25.0293 30.22C25.0297 30.1159 25.0096 30.0128 24.9701 29.9165C24.9306 29.8202 24.8726 29.7328 24.7993 29.6589C24.7257 29.5847 24.6382 29.5257 24.5417 29.4854C24.4453 29.445 24.3418 29.4241 24.2373 29.4238H2.77628C2.56528 29.425 2.36331 29.5096 2.21429 29.6589C2.14068 29.7326 2.08237 29.82 2.04272 29.9163C2.00308 30.0125 1.98286 30.1158 1.98328 30.22C1.98364 30.431 2.06739 30.6334 2.21628 30.783C2.36492 30.9313 2.56627 31.0147 2.77628 31.0149ZM9.7713 21.3198C9.4633 21.5138 9.16029 21.705 8.95029 21.843C7.77055 22.4672 6.78605 23.405 6.10529 24.553C5.76263 25.4764 5.65005 26.4691 5.77728 27.4458H21.2323C21.3657 26.4625 21.2541 25.4617 20.9073 24.532C20.22 23.3929 19.234 22.4637 18.0563 21.845C17.6993 21.61 17.4713 21.4668 17.2383 21.3188C15.7003 20.3498 14.0853 19.3319 13.5043 17.8999C12.9213 19.3329 11.3023 20.3518 9.7713 21.3198ZM6.07129 8.79297C6.72349 10.0184 7.72806 11.0201 8.95529 11.6689C9.16529 11.8059 9.46828 11.9979 9.77628 12.1909C11.3123 13.1599 12.9273 14.1779 13.5073 15.6089C14.0883 14.1779 15.7073 13.1599 17.2393 12.1909C17.5463 11.9979 17.8543 11.8039 18.0593 11.6689C19.2868 11.0205 20.2915 10.0187 20.9433 8.79297C21.2835 7.76255 21.3837 6.66808 21.2363 5.59302H5.77328C5.62528 6.66839 5.72551 7.76331 6.06628 8.79395L6.07129 8.79297ZM2.21829 2.2019C2.07081 2.35158 1.98813 2.5533 1.98813 2.76343C1.98813 2.97356 2.07081 3.17528 2.21829 3.32495C2.36771 3.47421 2.57008 3.55821 2.78128 3.55884H24.2343C24.3388 3.55878 24.4422 3.5382 24.5386 3.49805C24.6351 3.45789 24.7227 3.39905 24.7963 3.32495C24.87 3.25122 24.9285 3.16373 24.9684 3.06738C25.0084 2.97104 25.0289 2.86771 25.0289 2.76343C25.0289 2.65914 25.0084 2.55582 24.9684 2.45947C24.9285 2.36313 24.87 2.27564 24.7963 2.2019C24.6467 2.05301 24.4443 1.96936 24.2333 1.96899H2.77628C2.56522 1.96936 2.36287 2.05301 2.21329 2.2019H2.21829Z" fill="#F55767"/>
+                    </svg>
                 </div>
-
-                <p class="text-white font-medium mb-6">WorkTap — быстро, просто и безопасно!</p>
-                <a href="#" class="inline-block bg-purple-700 hover:bg-purple-800 text-white px-8 py-3.5 rounded-full font-semibold transition-colors">Начать!</a>
+                <h3 class="feature-title">Smart Features</h3>
+                <p class="feature-desc">
+                    Get your blood tests delivered at let home collect sample from the victory of the managements.
+                </p>
             </div>
 
-            <div class="absolute top-80 right-0 transform -translate-y-1/2 z-0">
-                <img src="./img/bag.png" alt="WorkTap бизнес" class="max-w-[1000px]" />
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-icon icon-blue">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="34" height="40" viewBox="0 0 34 40" fill="none">
+                        <path d="M6.65335 39.9951C6.53219 39.9947 6.41228 39.9703 6.30051 39.9236C6.18873 39.8768 6.08727 39.8087 6.00192 39.7227C5.91657 39.6367 5.84898 39.5347 5.80307 39.4226C5.75716 39.3105 5.73382 39.1903 5.73434 39.0691V36.8782C5.73248 36.1446 6.02174 35.4401 6.5386 34.9194C7.05547 34.3988 7.75775 34.1045 8.49136 34.1011H10.2003V29.854C10.1994 29.6473 10.2678 29.4464 10.3947 29.2832C10.5217 29.12 10.6997 29.004 10.9004 28.9541H10.9123C11.9088 28.7204 12.7866 28.1331 13.3827 27.301C13.9787 26.469 14.2526 25.4489 14.1533 24.4302C11.8786 23.3643 10.011 21.589 8.83133 19.3711C8.35882 18.5662 7.94414 17.7289 7.59036 16.8652C5.60359 15.7712 3.89126 14.24 2.58267 12.3875C1.27408 10.5349 0.403416 8.40934 0.0363451 6.17114C-0.0295461 5.76039 -0.00564437 5.34032 0.106413 4.9397C0.218471 4.53907 0.416018 4.1673 0.685454 3.85034C0.95489 3.53339 1.28979 3.27862 1.66714 3.10352C2.0445 2.92841 2.45531 2.83729 2.87131 2.83618H5.64633V1.96216C5.64474 1.44391 5.84891 0.94623 6.21396 0.578369C6.57901 0.210508 7.07511 0.00238213 7.59335 0H26.4073C26.9257 0.00238208 27.4219 0.210537 27.7871 0.578369C28.1523 0.946201 28.3566 1.44382 28.3553 1.96216V2.83618H31.1294C31.5453 2.83746 31.956 2.92885 32.3333 3.104C32.7106 3.27916 33.0454 3.53391 33.3148 3.85083C33.5842 4.16775 33.7818 4.53915 33.8939 4.9397C34.006 5.34025 34.03 5.76042 33.9643 6.17114C33.5973 8.40922 32.7268 10.5347 31.4184 12.3872C30.11 14.2397 28.3979 15.771 26.4113 16.8652C26.0569 17.7288 25.6419 18.5661 25.1693 19.3711C24.0019 21.5576 22.1692 23.316 19.9363 24.3921C19.8266 25.4166 20.0952 26.4459 20.6916 27.2861C21.2879 28.1264 22.171 28.7196 23.1743 28.9541H23.1853C23.3872 29.0027 23.5669 29.1179 23.6952 29.2812C23.8235 29.4446 23.893 29.6463 23.8924 29.854V34.1011H25.5923C26.326 34.1045 27.0284 34.3988 27.5454 34.9194C28.0625 35.44 28.3519 36.1445 28.3503 36.8782V39.0691C28.3507 39.1903 28.3272 39.3105 28.2812 39.4226C28.2352 39.5347 28.1676 39.6367 28.0821 39.7227C27.9967 39.8086 27.8951 39.8771 27.7833 39.9238C27.6715 39.9706 27.5515 39.9947 27.4303 39.9951H6.65335ZM7.57236 36.8772V38.1431H26.5163V36.8772C26.5169 36.6327 26.4204 36.398 26.2481 36.2246C26.0758 36.0512 25.8418 35.9532 25.5973 35.9521H8.49136C8.24709 35.9532 8.01317 36.0509 7.84091 36.2241C7.66865 36.3973 7.57209 36.6319 7.57236 36.8762V36.8772ZM12.0343 34.1001H22.0553V30.7791H12.0343V34.1001ZM15.0644 28.1101C14.8807 28.3992 14.6733 28.6723 14.4443 28.927H19.6533C18.6585 27.8266 18.0973 26.4024 18.0743 24.9192C17.7187 24.9717 17.3597 24.997 17.0003 24.9951C16.6698 24.9951 16.3397 24.9722 16.0124 24.927C15.9992 26.0553 15.6708 27.1576 15.0644 28.1091V28.1101ZM7.48434 1.95703V6.38623C7.3933 10.5846 8.40239 14.7336 10.4113 18.4211C12.2113 21.4711 14.5503 23.1501 17.0003 23.1501C19.4503 23.1501 21.7903 21.4721 23.5893 18.4211C25.5983 14.7336 26.6074 10.5846 26.5163 6.38623V1.95703C26.5165 1.9425 26.5137 1.92826 26.5083 1.91479C26.5028 1.90133 26.4947 1.88898 26.4845 1.87866C26.4742 1.86834 26.462 1.86008 26.4486 1.85449C26.4352 1.8489 26.4209 1.84619 26.4063 1.84619H7.59335C7.56435 1.84646 7.53662 1.85806 7.5162 1.87866C7.49579 1.89926 7.48434 1.92705 7.48434 1.95605V1.95703ZM28.3543 6.38623C28.3641 8.95959 28.0346 11.5228 27.3744 14.01C29.9197 11.9818 31.621 9.08069 32.1483 5.86914C32.1724 5.7245 32.1644 5.57625 32.1248 5.43506C32.0852 5.29387 32.0151 5.16306 31.9193 5.052C31.8223 4.93628 31.7011 4.84321 31.5643 4.7793C31.4275 4.71538 31.2784 4.68229 31.1273 4.68213H28.3534L28.3543 6.38623ZM2.07931 5.05103C1.98344 5.1622 1.91326 5.2932 1.87369 5.43457C1.83411 5.57594 1.8261 5.72434 1.85031 5.86914C2.37803 9.08081 4.07973 11.9819 6.62533 14.01C5.96539 11.5227 5.63622 8.95954 5.64633 6.38623V4.68604H2.87131C2.72092 4.68554 2.57225 4.71789 2.43564 4.78076C2.29902 4.84363 2.1778 4.9355 2.08035 5.05005L2.07931 5.05103ZM13.5514 16.1072C13.4124 16.0052 13.3046 15.8664 13.2401 15.7065C13.1757 15.5467 13.157 15.372 13.1863 15.2021L13.6593 12.4192L11.6523 10.4492C11.5295 10.3281 11.4429 10.1751 11.4019 10.0076C11.3609 9.84 11.3673 9.66415 11.4203 9.5C11.4727 9.33598 11.5699 9.19015 11.7011 9.07861C11.8322 8.96708 11.992 8.89445 12.1623 8.86914L14.9353 8.46313L16.1753 5.93213C16.2503 5.77721 16.3674 5.6466 16.5133 5.55518C16.6591 5.46375 16.8277 5.41528 16.9998 5.41528C17.172 5.41528 17.3406 5.46375 17.4864 5.55518C17.6322 5.6466 17.7493 5.77721 17.8243 5.93213L19.0633 8.46313L21.8363 8.86914C22.0069 8.89491 22.1668 8.96763 22.2982 9.07935C22.4297 9.19106 22.5273 9.3373 22.5802 9.50146C22.6331 9.66563 22.6391 9.84138 22.5976 10.0088C22.5561 10.1762 22.4687 10.3287 22.3453 10.4492L20.3393 12.4192L20.8123 15.2021C20.8414 15.372 20.8227 15.5465 20.7582 15.7063C20.6937 15.8661 20.5861 16.005 20.4474 16.1072C20.2907 16.2219 20.1015 16.2839 19.9073 16.2842C19.7584 16.2847 19.6117 16.2483 19.4803 16.1782L17.0003 14.864L14.5204 16.1782C14.3688 16.2584 14.1978 16.2944 14.0268 16.282C13.8558 16.2696 13.6917 16.2093 13.5533 16.1082L13.5514 16.1072ZM17.4264 12.998L18.6863 13.665L18.4453 12.2522C18.4202 12.1044 18.4312 11.9527 18.4774 11.8101C18.5235 11.6675 18.6035 11.5382 18.7104 11.4331L19.7303 10.4331L18.3224 10.2271C18.1745 10.2054 18.0343 10.148 17.9137 10.0598C17.7931 9.97164 17.6958 9.85547 17.6303 9.72119L17.0003 8.43506L16.3703 9.72119C16.3049 9.85547 16.2076 9.97164 16.087 10.0598C15.9664 10.148 15.8261 10.2054 15.6783 10.2271L14.2693 10.4331L15.2893 11.4331C15.3961 11.5383 15.4758 11.6677 15.5218 11.8103C15.5677 11.9529 15.5785 12.1045 15.5533 12.2522L15.3133 13.665L16.5733 12.998C16.705 12.9283 16.8518 12.8918 17.0008 12.8918C17.1499 12.8918 17.2966 12.9283 17.4283 12.998H17.4264Z" fill="#3DABDD"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Fast Performance</h3>
+                <p class="feature-desc">
+                    Get your blood tests delivered at let home collect sample from the victory of the managements.
+                </p>
+            </div>
+
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="feature-icon icon-yellow">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="33" height="30" viewBox="0 0 33 30" fill="none">
+                        <path d="M15.5098 29.0375V11.8205L11.0958 16.1503C10.908 16.3319 10.657 16.4335 10.3958 16.4335C10.1345 16.4335 9.88359 16.3319 9.6958 16.1503C9.60458 16.0625 9.53199 15.9573 9.48242 15.8408C9.43285 15.7243 9.40735 15.599 9.40735 15.4724C9.40735 15.3458 9.43285 15.2205 9.48242 15.104C9.53199 14.9875 9.60458 14.8822 9.6958 14.7944L15.7958 8.80854C15.9837 8.62719 16.2346 8.52583 16.4957 8.52583C16.7569 8.52583 17.0079 8.62719 17.1958 8.80854L23.2958 14.7944C23.387 14.8822 23.4596 14.9875 23.5092 15.104C23.5587 15.2205 23.5842 15.3458 23.5842 15.4724C23.5842 15.599 23.5587 15.7243 23.5092 15.8408C23.4596 15.9573 23.387 16.0625 23.2958 16.1503C23.1084 16.3304 22.8586 16.4311 22.5988 16.4311C22.3389 16.4311 22.0891 16.3304 21.9017 16.1503L17.4878 11.8205V29.0375C17.4763 29.2922 17.3671 29.5323 17.1829 29.7084C16.9986 29.8846 16.7536 29.9829 16.4988 29.9829C16.2439 29.9829 15.9989 29.8846 15.8147 29.7084C15.6305 29.5323 15.5212 29.2922 15.5098 29.0375ZM21.5328 20.7775C21.2777 20.7775 21.0329 20.6762 20.8525 20.4958C20.6721 20.3154 20.5708 20.0705 20.5708 19.8154C20.5708 19.5602 20.6721 19.3156 20.8525 19.1352C21.0329 18.9548 21.2777 18.8535 21.5328 18.8535H25.0698C26.64 18.8597 28.1503 18.2512 29.2778 17.1584C29.8286 16.6284 30.2667 15.9926 30.566 15.2893C30.8653 14.5859 31.0197 13.8293 31.0197 13.0649C31.0197 12.3005 30.8653 11.5439 30.566 10.8405C30.2667 10.1371 29.8286 9.50142 29.2778 8.97138C28.1499 7.87927 26.6398 7.27149 25.0698 7.27754C24.8448 7.27754 24.6398 7.28639 24.4598 7.30439C24.2584 7.32327 24.0581 7.35278 23.8597 7.39253C23.6342 7.43904 23.3994 7.40545 23.1958 7.2978C22.9922 7.19015 22.8324 7.01505 22.7438 6.80244C22.1562 5.35201 21.1431 4.11362 19.8378 3.25044C18.3122 2.24529 16.4904 1.78829 14.671 1.95454C12.8517 2.12079 11.1429 2.90047 9.82483 4.16548C9.0958 4.86777 8.51568 5.70968 8.11914 6.64106C7.7226 7.57244 7.51767 8.5741 7.51672 9.58637C7.51672 9.61137 7.51672 9.63852 7.51672 9.66352V9.70356C7.51607 9.83116 7.49038 9.95728 7.44092 10.0749C7.39145 10.1925 7.31925 10.2991 7.22852 10.3889C7.13778 10.4786 7.03028 10.5497 6.91211 10.5978C6.79393 10.646 6.66739 10.6702 6.53979 10.6694H6.48474L6.31677 10.6625H6.18872C5.07774 10.6584 4.0093 11.089 3.21179 11.8625C2.82173 12.2373 2.51143 12.6869 2.29944 13.1845C2.08745 13.6822 1.97815 14.2176 1.97815 14.7585C1.97815 15.2994 2.08745 15.8348 2.29944 16.3325C2.51143 16.8301 2.82173 17.2797 3.21179 17.6545C4.00942 18.4278 5.07778 18.8584 6.18872 18.8544H10.9408C11.1959 18.8544 11.4406 18.9558 11.621 19.1362C11.8014 19.3166 11.9028 19.5612 11.9028 19.8164C11.9028 20.0715 11.8014 20.3164 11.621 20.4968C11.4406 20.6772 11.1959 20.7785 10.9408 20.7785H6.18872C4.55567 20.784 2.98512 20.1514 1.81177 19.0156C1.23888 18.4645 0.783114 17.8034 0.471802 17.072C0.16049 16.3406 0 15.5539 0 14.759C0 13.9641 0.16049 13.1774 0.471802 12.446C0.783114 11.7146 1.23888 11.0534 1.81177 10.5024C2.83293 9.51287 4.16105 8.90131 5.57678 8.7685C5.77978 6.50351 6.79236 4.38759 8.42883 2.80854C10.0767 1.22458 12.2146 0.248649 14.4908 0.0414524C16.7671 -0.165744 19.046 0.408 20.9528 1.66841C22.3631 2.60195 23.5052 3.88771 24.2657 5.39839C24.5497 5.37039 24.8188 5.35639 25.0658 5.35639C27.1578 5.34956 29.1697 6.16019 30.6727 7.61543C31.4066 8.32077 31.9906 9.1672 32.3894 10.1037C32.7882 11.0402 32.9939 12.0475 32.9939 13.0654C32.9939 14.0833 32.7882 15.0908 32.3894 16.0273C31.9906 16.9638 31.4066 17.8102 30.6727 18.5156C29.1697 19.9708 27.1578 20.7812 25.0658 20.7744L21.5328 20.7775Z" fill="#D6AB00"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Unlimited Content</h3>
+                <p class="feature-desc">
+                    Get your blood tests delivered at let home collect sample from the victory of the managements.
+                </p>
+            </div>
+
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="feature-icon icon-green">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="37" height="37" viewBox="0 0 37 37" fill="none">
+                        <path d="M16.866 37C16.3244 37.0009 15.8002 36.8093 15.3868 36.4595C14.9734 36.1096 14.6977 35.6244 14.609 35.0901L14.176 32.49C13.3333 32.2308 12.5156 31.8961 11.733 31.49L9.56103 33.0349C9.17657 33.3133 8.71369 33.4625 8.23904 33.4609C7.93856 33.4612 7.641 33.4019 7.36361 33.2864C7.08622 33.1709 6.83448 33.0016 6.62301 32.7881L4.32302 30.488C3.93885 30.1064 3.70303 29.6006 3.65777 29.061C3.61251 28.5214 3.76077 27.9832 4.07601 27.543L5.59902 25.4251C5.16684 24.6231 4.81254 23.7817 4.54101 22.9121L1.91302 22.4651C1.37693 22.3766 0.889918 22.0999 0.539331 21.6848C0.188744 21.2697 -0.00246801 20.7433 2.40551e-05 20.2V16.947C-0.0010853 16.4054 0.19042 15.881 0.540307 15.4675C0.890195 15.0541 1.37567 14.7784 1.91003 14.6899L4.47604 14.2571C4.73759 13.3837 5.0818 12.5371 5.50402 11.729L3.95904 9.55689C3.64516 9.11612 3.49771 8.57852 3.54293 8.03931C3.58816 7.5001 3.82311 6.99439 4.20602 6.61206L6.51702 4.31202C6.89904 3.92856 7.4048 3.69319 7.94418 3.64795C8.48355 3.60272 9.02148 3.75048 9.46203 4.06494L11.588 5.59595C12.3894 5.1631 13.2306 4.80862 14.1 4.53711L14.548 1.90894C14.6368 1.3757 14.9118 0.891298 15.3242 0.541752C15.7365 0.192205 16.2594 0.000241339 16.8 3.49794e-06H20.054C20.5954 -0.000943422 21.1196 0.190392 21.533 0.540043C21.9464 0.889693 22.2221 1.37486 22.311 1.90894L22.743 4.4751C23.647 4.74744 24.5221 5.10743 25.356 5.55005L27.505 4.02002C27.8892 3.74174 28.3517 3.59255 28.826 3.594C29.1264 3.59355 29.424 3.65272 29.7013 3.76807C29.9787 3.88342 30.2305 4.05279 30.442 4.26612L32.742 6.56592C33.1265 6.94758 33.3624 7.45384 33.4077 7.99366C33.453 8.53347 33.3046 9.07162 32.989 9.51197L31.459 11.6531C31.8843 12.4585 32.2335 13.3019 32.502 14.1721L35.102 14.613C35.6357 14.6997 36.1204 14.9751 36.468 15.3892C36.8157 15.8032 37.003 16.3283 36.996 16.8689V20.1231C36.997 20.6645 36.8055 21.1887 36.4559 21.6021C36.1062 22.0154 35.6211 22.291 35.087 22.3799L32.487 22.813C32.2188 23.6837 31.8696 24.5274 31.444 25.333L32.974 27.481C33.2879 27.9217 33.4353 28.4596 33.3901 28.9988C33.3449 29.538 33.1099 30.0437 32.727 30.426L30.427 32.7261C30.045 33.1095 29.5392 33.3447 28.9999 33.3899C28.4605 33.4351 27.9226 33.2874 27.482 32.9729L25.341 31.4431C24.5351 31.8681 23.6915 32.2172 22.821 32.4861L22.381 35.0859C22.2924 35.6202 22.0167 36.1057 21.6033 36.4556C21.1899 36.8054 20.6656 36.997 20.124 36.9961L16.866 37ZM12.198 29.3789C13.1917 29.9515 14.2575 30.3887 15.367 30.679C15.5617 30.7288 15.7376 30.8343 15.8735 30.9824C16.0093 31.1305 16.0991 31.3147 16.132 31.5129L16.673 34.76C16.6805 34.8075 16.7048 34.8508 16.7415 34.8818C16.7782 34.9129 16.8249 34.9295 16.873 34.929H20.127C20.1751 34.9295 20.2218 34.9129 20.2585 34.8818C20.2953 34.8508 20.3196 34.8075 20.327 34.76L20.876 31.5129C20.9077 31.3142 20.9971 31.1292 21.1331 30.981C21.2692 30.8327 21.4458 30.7276 21.641 30.679C22.7791 30.3869 23.8698 29.934 24.88 29.334C25.0538 29.2314 25.2534 29.1814 25.455 29.1897C25.6565 29.198 25.8514 29.2646 26.016 29.3811L28.698 31.29C28.7313 31.3157 28.772 31.3298 28.814 31.3301C28.8415 31.3304 28.8687 31.3249 28.894 31.3142C28.9193 31.3035 28.9421 31.2879 28.961 31.2681L31.261 28.968C31.2944 28.9334 31.3148 28.8884 31.319 28.8406C31.3232 28.7927 31.3109 28.7449 31.284 28.7051L29.375 26.0149C29.2585 25.8504 29.1921 25.6558 29.184 25.4543C29.1758 25.2529 29.2262 25.0533 29.329 24.8799C29.9288 23.8695 30.3817 22.7791 30.674 21.6411C30.7241 21.4463 30.8297 21.27 30.9779 21.134C31.1261 20.9981 31.3106 20.9082 31.509 20.875L34.755 20.334C34.8027 20.3268 34.8462 20.3026 34.8774 20.2659C34.9087 20.2291 34.9256 20.1823 34.925 20.134H34.932V16.8799C34.9326 16.8317 34.9157 16.785 34.8844 16.7483C34.8532 16.7115 34.8097 16.6872 34.762 16.6799L31.516 16.1311C31.3172 16.0998 31.132 16.0104 30.9836 15.8743C30.8353 15.7382 30.7304 15.5614 30.682 15.366C30.3893 14.2284 29.9365 13.1381 29.337 12.1279C29.2343 11.9541 29.184 11.7543 29.1924 11.5525C29.2007 11.3507 29.2673 11.1557 29.384 10.991L31.293 8.31006C31.3201 8.27012 31.3326 8.22191 31.3284 8.17383C31.3242 8.12575 31.3036 8.08056 31.27 8.0459L28.97 5.7461C28.9508 5.7266 28.9279 5.71108 28.9027 5.70044C28.8775 5.6898 28.8504 5.68424 28.823 5.68409C28.7814 5.68667 28.7414 5.70053 28.707 5.72412L26.04 7.6399C25.8755 7.75679 25.6806 7.82345 25.479 7.83179C25.2774 7.84013 25.0776 7.78992 24.904 7.68702C23.8697 7.07695 22.7529 6.61881 21.588 6.32691C21.3914 6.27638 21.2136 6.16992 21.0764 6.02027C20.9391 5.87061 20.8484 5.68418 20.815 5.48389L20.274 2.26099C20.2668 2.2133 20.2426 2.16992 20.2058 2.13868C20.1691 2.10744 20.1223 2.09052 20.074 2.09107H16.82C16.7718 2.09052 16.725 2.10744 16.6882 2.13868C16.6515 2.16992 16.6273 2.2133 16.62 2.26099L16.064 5.53101C16.0282 5.72822 15.9373 5.91123 15.8017 6.05884C15.6661 6.20646 15.4915 6.31262 15.298 6.36499C14.1616 6.66137 13.0738 7.11982 12.068 7.72608C11.8929 7.82883 11.692 7.87894 11.4891 7.87061C11.2863 7.86228 11.0901 7.79573 10.924 7.67896L8.25701 5.77906C8.21786 5.75029 8.16958 5.73674 8.12118 5.74097C8.07278 5.7452 8.02758 5.76688 7.99401 5.80201L5.69402 8.10205C5.66076 8.13693 5.64044 8.1822 5.63644 8.23023C5.63243 8.27826 5.64499 8.32607 5.67202 8.36597L7.59603 11.0659C7.71384 11.2287 7.78166 11.4224 7.79125 11.6231C7.80084 11.8237 7.75177 12.0228 7.65002 12.196C7.05731 13.2096 6.61249 14.3025 6.32903 15.4419C6.27869 15.6386 6.17213 15.8163 6.02242 15.9534C5.87272 16.0905 5.68633 16.1812 5.48602 16.2141L2.26302 16.7549C2.21533 16.7621 2.17186 16.7865 2.14062 16.8232C2.10938 16.86 2.09247 16.9068 2.09301 16.9551V20.208C2.09247 20.2562 2.10938 20.3031 2.14062 20.3398C2.17186 20.3766 2.21533 20.4007 2.26302 20.408L5.53301 20.9641C5.73041 20.9997 5.91365 21.0905 6.06146 21.2261C6.20926 21.3617 6.31559 21.5364 6.36804 21.73C6.66403 22.8663 7.12205 23.9541 7.72802 24.96C7.83088 25.1352 7.88123 25.3363 7.87307 25.5393C7.86492 25.7423 7.79862 25.9386 7.68203 26.105L5.78204 28.771C5.75503 28.8108 5.74254 28.8586 5.74673 28.9065C5.75092 28.9544 5.77151 28.9994 5.80502 29.0339L8.10503 31.334C8.1243 31.3534 8.14719 31.3687 8.17242 31.3792C8.19765 31.3896 8.22472 31.3951 8.25204 31.395C8.29337 31.3927 8.33337 31.3796 8.36804 31.3569L11.073 29.4319C11.2475 29.3055 11.4576 29.2381 11.673 29.239C11.8577 29.2393 12.0392 29.2871 12.2 29.3779L12.198 29.3789ZM10.52 18.4961C10.5202 16.9171 10.9886 15.3736 11.866 14.0608C12.7434 12.748 13.9903 11.7248 15.4492 11.1206C16.908 10.5164 18.5132 10.3584 20.0619 10.6665C21.6105 10.9746 23.033 11.735 24.1496 12.8516C25.2661 13.9681 26.0265 15.3906 26.3346 16.9392C26.6427 18.4879 26.4846 20.0932 25.8805 21.552C25.2763 23.0109 24.2531 24.2576 22.9403 25.135C21.6275 26.0124 20.084 26.4808 18.505 26.481C16.3874 26.4799 14.3569 25.6381 12.8596 24.1406C11.3623 22.6432 10.5208 20.6127 10.52 18.4951V18.4961ZM12.607 18.4961C12.607 19.663 12.953 20.8037 13.6013 21.7739C14.2496 22.7442 15.1711 23.5002 16.2492 23.9468C17.3273 24.3933 18.5136 24.5104 19.658 24.2827C20.8025 24.0551 21.8538 23.4931 22.6789 22.668C23.5041 21.8428 24.066 20.7915 24.2937 19.647C24.5213 18.5025 24.4045 17.3164 23.9579 16.2383C23.5114 15.1602 22.7551 14.2386 21.7849 13.5903C20.8146 12.942 19.6739 12.596 18.507 12.596C16.9424 12.596 15.4419 13.2175 14.3354 14.3237C13.229 15.43 12.6073 16.9305 12.607 18.4951V18.4961Z" fill="#40975F"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Ultimate Customization</h3>
+                <p class="feature-desc">
+                    Get your blood tests delivered at let home collect sample from the victory of the managements.
+                </p>
+            </div>
+
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="feature-icon icon-purple">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="37" viewBox="0 0 40 37" fill="none">
+                        <path d="M25.6802 36.6169L22.3642 33.2371L19.0472 36.6169C18.93 36.7368 18.79 36.8322 18.6354 36.8972C18.4809 36.9622 18.3149 36.9956 18.1472 36.9956C17.9795 36.9956 17.8135 36.9622 17.659 36.8972C17.5044 36.8322 17.3644 36.7368 17.2472 36.6169C17.0073 36.3708 16.873 36.0408 16.873 35.697C16.873 35.3533 17.0073 35.0232 17.2472 34.7771L20.5642 31.397L17.2472 28.0181C17.0073 27.7719 16.873 27.4419 16.873 27.0981C16.873 26.7544 17.0073 26.4241 17.2472 26.178C17.3645 26.0582 17.5046 25.9631 17.6591 25.8982C17.8137 25.8333 17.9796 25.7998 18.1472 25.7998C18.3148 25.7998 18.4808 25.8333 18.6353 25.8982C18.7899 25.9631 18.9299 26.0582 19.0472 26.178L22.3642 29.5581L25.6802 26.178C25.7976 26.0582 25.9376 25.9631 26.0921 25.8982C26.2466 25.8333 26.4126 25.7998 26.5802 25.7998C26.7478 25.7998 26.9138 25.8333 27.0684 25.8982C27.2229 25.9631 27.3629 26.0582 27.4802 26.178C27.7199 26.4242 27.8541 26.7545 27.8541 27.0981C27.8541 27.4418 27.7199 27.7718 27.4802 28.0181L24.1642 31.397L27.4802 34.7771C27.7202 35.0232 27.8544 35.3533 27.8544 35.697C27.8544 36.0408 27.7202 36.3708 27.4802 36.6169C27.363 36.7368 27.223 36.8322 27.0684 36.8972C26.9139 36.9622 26.7479 36.9956 26.5802 36.9956C26.4125 36.9956 26.2466 36.9622 26.092 36.8972C25.9375 36.8322 25.7975 36.7368 25.6802 36.6169ZM1.11523 30.7791C1.12883 30.0363 1.36147 29.3139 1.78406 28.7029C2.20664 28.0919 2.80034 27.6193 3.49054 27.3445C4.18074 27.0696 4.93671 27.0049 5.66364 27.1582C6.39056 27.3115 7.05601 27.6759 7.57648 28.2061C8.09694 28.7362 8.44922 29.4083 8.58911 30.1379C8.729 30.8676 8.65028 31.6223 8.36279 32.3074C8.07531 32.9924 7.59189 33.5773 6.97321 33.9885C6.35452 34.3998 5.6281 34.6192 4.88519 34.6191C3.87629 34.6094 2.91256 34.1993 2.20581 33.4792C1.49906 32.7592 1.10715 31.788 1.11621 30.7791H1.11523ZM4.88721 24.7991C4.62694 24.7992 4.36698 24.8172 4.10919 24.853C4.91363 21.9394 6.23831 19.1952 8.01923 16.7529C9.83413 14.2632 12.1472 12.1783 14.8113 10.6306C17.4754 9.08293 20.4323 8.10626 23.4942 7.76294L20.7652 5.34497C20.5092 5.11604 20.3528 4.79621 20.3293 4.45361C20.3057 4.11102 20.417 3.77277 20.6392 3.51099C20.7476 3.38234 20.8807 3.27679 21.0306 3.20044C21.1805 3.12409 21.3442 3.07843 21.512 3.06641C21.6798 3.05438 21.8482 3.07618 22.0075 3.13037C22.1668 3.18456 22.3136 3.27021 22.4392 3.38208L27.5842 7.94214C27.8403 8.17124 27.9967 8.49122 28.0202 8.83398C28.0437 9.17674 27.9325 9.51515 27.7102 9.7771L23.2372 15.022C23.1289 15.1507 22.9957 15.2564 22.8458 15.3328C22.6958 15.4091 22.5321 15.4546 22.3643 15.4666C22.1964 15.4785 22.0279 15.4564 21.8687 15.4021C21.7094 15.3477 21.5627 15.262 21.4372 15.1499C21.1812 14.921 21.0248 14.6011 21.0013 14.2585C20.9777 13.9159 21.089 13.5777 21.3112 13.3159L23.8542 10.334C21.1416 10.6161 18.5184 11.4642 16.1539 12.8232C13.7895 14.1823 11.7363 16.0222 10.1272 18.2241C8.60426 20.3033 7.44545 22.6259 6.7002 25.093C6.11588 24.8984 5.50411 24.7992 4.88824 24.7991H4.88721ZM32.4552 8.66992C32.4686 7.92709 32.7011 7.2049 33.1236 6.59375C33.5461 5.9826 34.1396 5.50985 34.8298 5.23486C35.52 4.95987 36.2761 4.89492 37.0031 5.0481C37.73 5.20127 38.3956 5.56561 38.9162 6.0957C39.4368 6.62579 39.7891 7.29794 39.9291 8.02759C40.069 8.75724 39.9903 9.51193 39.7029 10.197C39.4154 10.8821 38.932 11.4671 38.3133 11.8784C37.6946 12.2897 36.9682 12.5091 36.2252 12.509C35.2165 12.4993 34.2529 12.0895 33.5462 11.3696C32.8395 10.6498 32.4474 9.67866 32.4562 8.66992H32.4552ZM8.80719 10.8181L5.49023 7.43799L2.17419 10.8181C2.05688 10.9379 1.91687 11.033 1.76233 11.0979C1.60779 11.1628 1.44186 11.1963 1.27423 11.1963C1.1066 11.1963 0.940612 11.1628 0.786072 11.0979C0.631532 11.033 0.491523 10.9379 0.374207 10.8181C0.134272 10.572 0 10.2417 0 9.89795C0 9.55422 0.134272 9.22416 0.374207 8.97803L3.69122 5.59814L0.374207 2.21899C0.134272 1.97286 0 1.6428 0 1.29907C0 0.955341 0.134272 0.625043 0.374207 0.378906C0.491383 0.258925 0.631391 0.163727 0.78595 0.0986328C0.940509 0.0335387 1.10652 0 1.27423 0C1.44194 0 1.60795 0.0335387 1.76251 0.0986328C1.91707 0.163727 2.05702 0.258925 2.17419 0.378906L5.49023 3.75903L8.80719 0.378906C8.92437 0.258925 9.06437 0.163727 9.21893 0.0986328C9.37349 0.0335387 9.53951 0 9.70721 0C9.87492 0 10.0409 0.0335387 10.1955 0.0986328C10.3501 0.163727 10.4901 0.258925 10.6072 0.378906C10.8467 0.625287 10.9807 0.955493 10.9807 1.29907C10.9807 1.64265 10.8467 1.97261 10.6072 2.21899L7.29022 5.59912L10.6062 8.97803C10.8461 9.22416 10.9804 9.55422 10.9804 9.89795C10.9804 10.2417 10.8461 10.572 10.6062 10.8181C10.489 10.938 10.3489 11.0331 10.1944 11.0981C10.0398 11.1632 9.87391 11.1965 9.70624 11.1965C9.53857 11.1965 9.37257 11.1632 9.21802 11.0981C9.06347 11.0331 8.92346 10.938 8.80621 10.8181H8.80719Z" fill="#5856D6"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Boost Productivity</h3>
+                <p class="feature-desc">
+                    Get your blood tests delivered at let home collect sample from the victory of the managements.
+                </p>
+            </div>
+
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+                <div class="feature-icon icon-peach">
+                    <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                        <rect width="34" height="34" fill="url(#pattern0_3734_16626)"/>
+                        <defs>
+                            <pattern id="pattern0_3734_16626" patternContentUnits="objectBoundingBox" width="1" height="1">
+                                <use xlink:href="#image0_3734_16626" transform="scale(0.0294118)"/>
+                            </pattern>
+                            <image id="image0_3734_16626" width="34" height="34" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACIAAAAiCAYAAAA6RwvCAAAABHNCSVQICAgIfAhkiAAABAhJREFUWIXFl1uIVlUUgL/z93sZax4U3RmRWTE7pYtEYRcqIgayIHrIMqFIu0jSIHnZFD1WYLlDugiV+JAlhQ1d8MWiC02liT01ZdomisaI3JqBjpLNjKeHtc7Mafz/858ziS447H/WXmvvb/Zee6+1kzRNAYjOTgDuB+4ArgQmMTb5HfgC2Gh82FbWKUnTlOjsxcDrwDWqHwD+HiNIe+73WmCV8SFt5VSPzrYBm4CrgF3q/AnQP0aQC4F7gMeAFcAvwLpWTsm+VR1LgNeAH4CbjA/7xwjwH4nOLgTeAv4EZrcatw7cqb+fKzLWGFoA3A7sAzYZH3Y0szc+vB2dfQi4GbgeeL8IpAZcARwDPiuAmKb9G4H5wKPA9ujsk0WDA1u0vaiFHTWgTUGKYmI5cB3wM7AYWAOkwNPR2VkFflnAD7YCqeuAiUI1k9u07TI+bAWIzs4E7gZuBPY08cvGvEW3NlGoPmCH8aEvD1JGeoEzgXxMZEcyKeE/T7+8HIrOrjY+PFsF5AFgvPHhaHS2E+hEgnwA6Cnh3wNsV+hxwBwdY3V09nzjw9JSIMaHQWAwOjsH+DjX9bjxodm25OUD48MLeUV0dh7wHvBIdHZrUVw0krO03Q90Gh/WlPQ7Y7TC+PAh8JT++XDZrcnkO+BF4Gvjw6cV/GZEZy9H4mqP8WFA9a8ADphbaUWMD4eQ7dhc0iUL6GXAt0jQv5zr7wcOAO2VQKKzHUCMzr5TxQ+5iXv1+z6nryEBnFbdmmPAb8AfJe2zbO6MD28WGVbdmj7gUuPDsla20dm5wELgMLAtOlt431RdEVrVFtHZiUg6WA+MV/UWoBadPQ6sNz68VBokOrsA6AImAMeRvSxzi05hJMkN6RyX5PpnN3LKgwxPEp1dCTxfYtJm8ivwBtCN/BPZ+EPAT0UgCXA0OtuO3BOLVb8cOBt4AtiMVG8Jciz7GTmeeek3PuytSp6B/ANMBzYghcxh4EHjQ3d0dqna7DU+7Mwco7OLkCUfDVOLzo7jxNs0W5F3jQ8n5Ke6drYhhc9M4EfgPuPDN2ozUdvhgbVQ2tBgsjJyHg0SZbYibQrRA9w1qmT8S9vpOd0BJHtexkgMtJKsFvmoUWe2IiDPiS7jw5FRNjt1ss7o7BTjw0E9wp/rd1KkjpT+k40P3U1sdgNfIZXYWmDRyZo8L0n20iuS6Oy1yFtnElKPdANVT8YQkrWHa2MN6l3AuaVA1OkGpIq/oCJAXnqRGAxjBlHHachWXg1MrQCQIrdtB1I432t8+DI6W0cedtVA/o9EZycj+Wc+cm+tND6si87uBmacMhCFSZDUsUJVzyCvx3NOKUgOaAlSqWXZ+eBpAVGYW5HEOBU4ctpAFGYW8CqQ/Asgj1lfK9ukIwAAAABJRU5ErkJggg=="/>
+                        </defs>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Customer Support</h3>
+                <p class="feature-desc">
+                    Get your blood tests delivered at let home collect sample from the victory of the managements.
+                </p>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <footer class="bg-[#F2F0FE] py-10 px-5">
-        <div class="container mx-auto">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-10">
-                <div>
-                    <h4 class="text-xl font-bold mb-5">Топ категории</h4>
-                    <ul class="space-y-2 text-sm">
-                        <li><a href="#" class="text-gray-600 hover:text-[#00c853] transition-colors">Тексты и переводы</a></li>
-                        <li><a href="#" class="text-gray-600 hover:text-[#00c853] transition-colors">Разработка</a></li>
-                        <li><a href="#" class="text-gray-600 hover:text-[#00c853] transition-colors">Дизайн</a></li>
-                        <li><a href="#" class="text-gray-600 hover:text-[#00c853] transition-colors">Аудио, видео монтаж</a></li>
-                        <li><a href="#" class="text-gray-600 hover:text-[#00c853] transition-colors">Соцсети и реклама</a></li>
-                        <li><a href="#" class="text-gray-600 hover:text-[#00c853] transition-colors">Бизнес и жизнь</a></li>
-                        <li><a href="#" class="text-gray-600 hover:text-[#00c853] transition-colors">SEO и оптимизация</a></li>
-                    </ul>
-                </div>
+<section class="tech-section">
+    <div class="container">
+        <div class="text-block1">
+            <span class="section-tag1">CORE FEATURES</span>
+            <h1 class="section-title1">
+                Smart Jackpots<br>
+                that you may love this<br>
+                anytime & anywhere
+            </h1>
+            <p class="section-desc1">
+                Get your tests delivered at let home collect sample <br>
+                from the victory of the managements that supplies
+                <br> best design system guidelines ever. Get your tests <br>
+                delivered at let home collect sample.
+            </p>
+            <button class="btn-section">Get Started</button>
+        </div>
 
-                <div>
-                    <h4 class="text-xl font-bold mb-5">О Проекте</h4>
-                    <ul class="space-y-2 text-sm">
-                        <li><a href="#" class="text-gray-600 hover:text-[#00c853] transition-colors">О Нас</a></li>
-                        <li><a href="#" class="text-gray-600 hover:text-[#00c853] transition-colors">Как Это Работает</a></li>
-                        <li><a href="#" class="text-gray-600 hover:text-[#00c853] transition-colors">Политика Приватности</a></li>
-                        <li><a href="#" class="text-gray-600 hover:text-[#00c853] transition-colors">Правила Пользования</a></li>
-                        <li><a href="#" class="text-gray-600 hover:text-[#00c853] transition-colors">Пресса о нас</a></li>
-                    </ul>
-                </div>
 
-                <div>
-                    <h4 class="text-xl font-bold mb-5">Поддержка</h4>
-                    <ul class="space-y-2 text-sm">
-                        <li><a href="#" class="text-gray-600 hover:text-[#00c853] transition-colors">Контакты</a></li>
-                        <li><a href="#" class="text-gray-600 hover:text-[#00c853] transition-colors">Политика Безопасности</a></li>
-                        <li><a href="#" class="text-gray-600 hover:text-[#00c853] transition-colors">FAQ</a></li>
-                    </ul>
-                </div>
-
-                <div>
-                    <h4 class="text-xl font-bold mb-5">Follow</h4>
-                    <div class="flex gap-2.5 mt-4">
-                        <a href="#" class="w-12 h-12 flex items-center justify-center rounded">
-                            <svg width="30" height="30" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path fill-rule="evenodd" clip-rule="evenodd" d="M0 25.1396C0 37.5687 9.02708 47.9042 20.8333 50V31.9437H14.5833V25H20.8333V19.4438C20.8333 13.1937 24.8604 9.72292 30.5562 9.72292C32.3604 9.72292 34.3062 10 36.1104 10.2771V16.6667H32.9167C29.8604 16.6667 29.1667 18.1937 29.1667 20.1396V25H35.8333L34.7229 31.9437H29.1667V50C40.9729 47.9042 50 37.5708 50 25.1396C50 11.3125 38.75 0 25 0C11.25 0 0 11.3125 0 25.1396Z" fill="#222222"/>
-                            </svg>
-                        </a>
-                        <a href="#" class="w-12 h-12 flex items-center justify-center rounded">
-                            <svg width="30" height="30" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <g clip-path="url(#clip0_1196_82)">
-                                    <path d="M25 0C11.1942 0 0 11.1942 0 25C0 38.8058 11.1942 50 25 50C38.8058 50 50 38.8058 50 25C50 11.1942 38.8058 0 25 0ZM37.0145 18.8449C37.0312 19.1071 37.0312 19.3806 37.0312 19.6484C37.0312 27.8404 30.7924 37.2768 19.3917 37.2768C15.8761 37.2768 12.6172 36.2556 9.87165 34.4978C10.3739 34.5536 10.8538 34.5759 11.3672 34.5759C14.269 34.5759 16.9364 33.5938 19.0625 31.9308C16.3393 31.875 14.0513 30.0893 13.2701 27.6339C14.2243 27.7734 15.0837 27.7734 16.0658 27.5223C14.6637 27.2374 13.4033 26.4759 12.499 25.3671C11.5946 24.2583 11.102 22.8706 11.1049 21.4397V21.3616C11.9252 21.8248 12.8906 22.1094 13.9007 22.1484C13.0516 21.5826 12.3552 20.8159 11.8734 19.9165C11.3915 19.017 11.1391 18.0126 11.1384 16.9922C11.1384 15.8371 11.4397 14.7824 11.981 13.8672C13.5374 15.7831 15.4795 17.3501 17.6812 18.4663C19.8828 19.5825 22.2947 20.223 24.76 20.346C23.8839 16.1328 27.0312 12.7232 30.8147 12.7232C32.6004 12.7232 34.2076 13.471 35.3404 14.6763C36.7411 14.4141 38.0804 13.8895 39.2746 13.1864C38.8114 14.6205 37.8404 15.8315 36.5513 16.596C37.8013 16.4621 39.0067 16.1161 40.1228 15.6306C39.2801 16.8694 38.2254 17.9688 37.0145 18.8449Z" fill="#222222"/>
-                                </g>
-                            </svg>
-                        </a>
-                        <a href="#" class="w-12 h-12 flex items-center justify-center rounded">
-                            <svg width="30" height="30" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <circle cx="25" cy="25" r="25" fill="#222222"/>
-                                <path fill="#F7F6FF" d="M19.7095 12.2437C21.078 12.1807 21.5143 12.1667 25.0003 12.1667C28.4863 12.1667 28.9227 12.1819 30.29 12.2437C31.6573 12.3056 32.5907 12.5237 33.4073 12.8399C34.2625 13.1631 35.0383 13.6682 35.68 14.3216C36.3333 14.9621 36.8373 15.7367 37.1593 16.5931C37.4767 17.4097 37.6937 18.3431 37.7567 19.7081C37.8197 21.0789 37.8337 21.5152 37.8337 25.0001C37.8337 28.4861 37.8185 28.9224 37.7567 30.2909C37.6948 31.6559 37.4767 32.5892 37.1593 33.4059C36.8373 34.2624 36.3325 35.0383 35.68 35.6797C35.0383 36.3331 34.2625 36.8371 33.4073 37.1591C32.5907 37.4764 31.6573 37.6934 30.2923 37.7564C28.9227 37.8194 28.4863 37.8334 25.0003 37.8334C21.5143 37.8334 21.078 37.8182 19.7095 37.7564C18.3445 37.6946 17.4112 37.4764 16.5945 37.1591C15.7381 36.837 14.9621 36.3322 14.3207 35.6797C13.6678 35.0389 13.1625 34.2633 12.8402 33.4071C12.524 32.5904 12.307 31.6571 12.244 30.2921C12.181 28.9212 12.167 28.4849 12.167 25.0001C12.167 21.5141 12.1822 21.0777 12.244 19.7104C12.3058 18.3431 12.524 17.4097 12.8402 16.5931C13.163 15.7368 13.6686 14.9613 14.3218 14.3204C14.9624 13.6677 15.7375 13.1624 16.5933 12.8399C17.41 12.5237 18.3433 12.3067 19.7083 12.2437H19.7095ZM30.1862 14.5537C28.8328 14.4919 28.4268 14.4791 25.0003 14.4791C21.5738 14.4791 21.1678 14.4919 19.8145 14.5537C18.5627 14.6109 17.8837 14.8197 17.431 14.9959C16.8325 15.2292 16.4043 15.5057 15.9552 15.9549C15.5294 16.3691 15.2017 16.8734 14.9962 17.4307C14.82 17.8834 14.6112 18.5624 14.554 19.8142C14.4922 21.1676 14.4793 21.5736 14.4793 25.0001C14.4793 28.4266 14.4922 28.8326 14.554 30.1859C14.6112 31.4377 14.82 32.1167 14.9962 32.5694C15.2015 33.1259 15.5293 33.6311 15.9552 34.0452C16.3693 34.4711 16.8745 34.7989 17.431 35.0042C17.8837 35.1804 18.5627 35.3892 19.8145 35.4464C21.1678 35.5082 21.5727 35.5211 25.0003 35.5211C28.428 35.5211 28.8328 35.5082 30.1862 35.4464C31.438 35.3892 32.117 35.1804 32.5697 35.0042C33.1682 34.7709 33.5963 34.4944 34.0455 34.0452C34.4713 33.6311 34.7992 33.1259 35.0045 32.5694C35.1807 32.1167 35.3895 31.4377 35.4467 30.1859C35.5085 28.8326 35.5213 28.4266 35.5213 25.0001C35.5213 21.5736 35.5085 21.1676 35.4467 19.8142C35.3895 18.5624 35.1807 17.8834 35.0045 17.4307C34.7712 16.8322 34.4947 16.4041 34.0455 15.9549C33.6312 15.5292 33.127 15.2015 32.5697 14.9959C32.117 14.8197 31.438 14.6109 30.1862 14.5537ZM23.3612 28.9562C24.2766 29.3373 25.2959 29.3887 26.2451 29.1018C27.1942 28.8148 28.0143 28.2071 28.5652 27.3827C29.1161 26.5582 29.3637 25.5681 29.2657 24.5814C29.1677 23.5946 28.7302 22.6725 28.0278 21.9726C27.5801 21.5251 27.0387 21.1825 26.4427 20.9694C25.8467 20.7563 25.2108 20.678 24.5809 20.7401C23.951 20.8023 23.3427 21.0033 22.7998 21.3287C22.2569 21.6542 21.7929 22.0959 21.4412 22.6222C21.0895 23.1485 20.8589 23.7463 20.7659 24.3724C20.673 24.9985 20.72 25.6374 20.9036 26.2432C21.0872 26.8489 21.4029 27.4065 21.8278 27.8756C22.2528 28.3447 22.7765 28.7138 23.3612 28.9562ZM20.336 20.3357C20.9485 19.7232 21.6757 19.2373 22.476 18.9058C23.2763 18.5743 24.1341 18.4037 25.0003 18.4037C25.8666 18.4037 26.7243 18.5743 27.5246 18.9058C28.325 19.2373 29.0521 19.7232 29.6647 20.3357C30.2772 20.9483 30.7631 21.6755 31.0946 22.4758C31.4261 23.2761 31.5967 24.1338 31.5967 25.0001C31.5967 25.8663 31.4261 26.7241 31.0946 27.5244C30.7631 28.3247 30.2772 29.0519 29.6647 29.6644C28.4276 30.9015 26.7498 31.5964 25.0003 31.5964C23.2509 31.5964 21.573 30.9015 20.336 29.6644C19.0989 28.4274 18.404 26.7495 18.404 25.0001C18.404 23.2506 19.0989 21.5728 20.336 20.3357ZM33.0597 19.3861C33.2114 19.2429 33.333 19.0707 33.417 18.8797C33.5011 18.6887 33.5459 18.4828 33.549 18.2742C33.552 18.0655 33.5132 17.8584 33.4347 17.665C33.3563 17.4717 33.2398 17.296 33.0923 17.1485C32.9447 17.0009 32.7691 16.8845 32.5757 16.806C32.3824 16.7276 32.1752 16.6887 31.9666 16.6918C31.7579 16.6948 31.552 16.7397 31.361 16.8237C31.17 16.9078 30.9978 17.0293 30.8547 17.1811C30.5762 17.4763 30.4237 17.8684 30.4296 18.2742C30.4356 18.6799 30.5994 19.0674 30.8863 19.3544C31.1733 19.6414 31.5608 19.8052 31.9666 19.8111C32.3723 19.817 32.7645 19.6646 33.0597 19.3861Z" />
-                            </svg>
-                        </a>
-                        <a href="#" class="w-12 h-12 flex items-center justify-center rounded">
-                            <svg width="30" height="30" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <circle cx="25" cy="25" r="25" fill="#222222"/>
-                                <path fill="#F7F6FF" d="M19.7095 12.2437C21.078 12.1807 21.5143 12.1667 25.0003 12.1667C28.4863 12.1667 28.9227 12.1819 30.29 12.2437C31.6573 12.3056 32.5907 12.5237 33.4073 12.8399C34.2625 13.1631 35.0383 13.6682 35.68 14.3216C36.3333 14.9621 36.8373 15.7367 37.1593 16.5931C37.4767 17.4097 37.6937 18.3431 37.7567 19.7081C37.8197 21.0789 37.8337 21.5152 37.8337 25.0001C37.8337 28.4861 37.8185 28.9224 37.7567 30.2909C37.6948 31.6559 37.4767 32.5892 37.1593 33.4059C36.8373 34.2624 36.3325 35.0383 35.68 35.6797C35.0383 36.3331 34.2625 36.8371 33.4073 37.1591C32.5907 37.4764 31.6573 37.6934 30.2923 37.7564C28.9227 37.8194 28.4863 37.8334 25.0003 37.8334C21.5143 37.8334 21.078 37.8182 19.7095 37.7564C18.3445 37.6946 17.4112 37.4764 16.5945 37.1591C15.7381 36.837 14.9621 36.3322 14.3207 35.6797C13.6678 35.0389 13.1625 34.2633 12.8402 33.4071C12.524 32.5904 12.307 31.6571 12.244 30.2921C12.181 28.9212 12.167 28.4849 12.167 25.0001C12.167 21.5141 12.1822 21.0777 12.244 19.7104C12.3058 18.3431 12.524 17.4097 12.8402 16.5931C13.163 15.7368 13.6686 14.9613 14.3218 14.3204C14.9624 13.6677 15.7375 13.1624 16.5933 12.8399C17.41 12.5237 18.3433 12.3067 19.7083 12.2437H19.7095ZM30.1862 14.5537C28.8328 14.4919 28.4268 14.4791 25.0003 14.4791C21.5738 14.4791 21.1678 14.4919 19.8145 14.5537C18.5627 14.6109 17.8837 14.8197 17.431 14.9959C16.8325 15.2292 16.4043 15.5057 15.9552 15.9549C15.5294 16.3691 15.2017 16.8734 14.9962 17.4307C14.82 17.8834 14.6112 18.5624 14.554 19.8142C14.4922 21.1676 14.4793 21.5736 14.4793 25.0001C14.4793 28.4266 14.4922 28.8326 14.554 30.1859C14.6112 31.4377 14.82 32.1167 14.9962 32.5694C15.2015 33.1259 15.5293 33.6311 15.9552 34.0452C16.3693 34.4711 16.8745 34.7989 17.431 35.0042C17.8837 35.1804 18.5627 35.3892 19.8145 35.4464C21.1678 35.5082 21.5727 35.5211 25.0003 35.5211C28.428 35.5211 28.8328 35.5082 30.1862 35.4464C31.438 35.3892 32.117 35.1804 32.5697 35.0042C33.1682 34.7709 33.5963 34.4944 34.0455 34.0452C34.4713 33.6311 34.7992 33.1259 35.0045 32.5694C35.1807 32.1167 35.3895 31.4377 35.4467 30.1859C35.5085 28.8326 35.5213 28.4266 35.5213 25.0001C35.5213 21.5736 35.5085 21.1676 35.4467 19.8142C35.3895 18.5624 35.1807 17.8834 35.0045 17.4307C34.7712 16.8322 34.4947 16.4041 34.0455 15.9549C33.6312 15.5292 33.127 15.2015 32.5697 14.9959C32.117 14.8197 31.438 14.6109 30.1862 14.5537ZM23.3612 28.9562C24.2766 29.3373 25.2959 29.3887 26.2451 29.1018C27.1942 28.8148 28.0143 28.2071 28.5652 27.3827C29.1161 26.5582 29.3637 25.5681 29.2657 24.5814C29.1677 23.5946 28.7302 22.6725 28.0278 21.9726C27.5801 21.5251 27.0387 21.1825 26.4427 20.9694C25.8467 20.7563 25.2108 20.678 24.5809 20.7401C23.951 20.8023 23.3427 21.0033 22.7998 21.3287C22.2569 21.6542 21.7929 22.0959 21.4412 22.6222C21.0895 23.1485 20.8589 23.7463 20.7659 24.3724C20.673 24.9985 20.72 25.6374 20.9036 26.2432C21.0872 26.8489 21.4029 27.4065 21.8278 27.8756C22.2528 28.3447 22.7765 28.7138 23.3612 28.9562ZM20.336 20.3357C20.9485 19.7232 21.6757 19.2373 22.476 18.9058C23.2763 18.5743 24.1341 18.4037 25.0003 18.4037C25.8666 18.4037 26.7243 18.5743 27.5246 18.9058C28.325 19.2373 29.0521 19.7232 29.6647 20.3357C30.2772 20.9483 30.7631 21.6755 31.0946 22.4758C31.4261 23.2761 31.5967 24.1338 31.5967 25.0001C31.5967 25.8663 31.4261 26.7241 31.0946 27.5244C30.7631 28.3247 30.2772 29.0519 29.6647 29.6644C28.4276 30.9015 26.7498 31.5964 25.0003 31.5964C23.2509 31.5964 21.573 30.9015 20.336 29.6644C19.0989 28.4274 18.404 26.7495 18.404 25.0001C18.404 23.2506 19.0989 21.5728 20.336 20.3357ZM33.0597 19.3861C33.2114 19.2429 33.333 19.0707 33.417 18.8797C33.5011 18.6887 33.5459 18.4828 33.549 18.2742C33.552 18.0655 33.5132 17.8584 33.4347 17.665C33.3563 17.4717 33.2398 17.296 33.0923 17.1485C32.9447 17.0009 32.7691 16.8845 32.5757 16.806C32.3824 16.7276 32.1752 16.6887 31.9666 16.6918C31.7579 16.6948 31.552 16.7397 31.361 16.8237C31.17 16.9078 30.9978 17.0293 30.8547 17.1811C30.5762 17.4763 30.4237 17.8684 30.4296 18.2742C30.4356 18.6799 30.5994 19.0674 30.8863 19.3544C31.1733 19.6414 31.5608 19.8052 31.9666 19.8111C32.3723 19.817 32.7645 19.6646 33.0597 19.3861Z" />
-                            </svg>
-                        </a>
-                    </div>
-                </div>
+        <div class="icons-circle">
+            <div class="icon-center">
+                <img src="./img/java.png" alt="Java" class="icon-img">
             </div>
 
-            <div class="text-center text-gray-900 text-sm">
-                Copyright @ 2021 | WorkTap – Worktap.KZ. All Rights Reserved
+            <!-- Вращающиеся иконки -->
+            <div class="icon-item icon-item-1">
+                <img src="./img/github.png" alt="GitHub" class="icon-img">
+            </div>
+            <div class="icon-item icon-item-2">
+                <img src="./img/swift.png" alt="Swift" class="icon-img">
+            </div>
+            <div class="icon-item icon-item-3">
+                <img src="./img/python.png" alt="Python" class="icon-img">
+            </div>
+            <div class="icon-item icon-item-4">
+                <img src="img/flutter1.png" alt="Flutter" class="icon-img">
+            </div>
+            <div class="icon-item icon-item-5">
+                <img src="img/dd.png" alt="Hummingbird" class="icon-img">
+            </div>
+            <div class="icon-item icon-item-6">
+                <img src="./img/azure.png" alt="Azure" class="icon-img">
             </div>
         </div>
-    </footer>
+    </div>
+</section>
+
+<section class="disbursement-process-section">
+    <!-- Фоновая картинка поверх синего фона -->
+    <div class="disbursement-process-background-image">
+        <img src="./img/Sas.png" alt="">
+    </div>
+
+    <div class="disbursement-process-container">
+        <div class="disbursement-process-header">
+      <span class="disbursement-process-subtitle">
+        WHAT’S THE FUNCTION
+      </span>
+            <h2 class="disbursement-process-title">
+                Let’s see how it works
+            </h2>
+        </div>
+
+        <div class="disbursement-process-steps-wrapper">
+
+            <!-- Step 1 -->
+            <div class="disbursement-process-step">
+                <div class="disbursement-process-step-number">01</div>
+                <h3 class="disbursement-process-step-title">
+                    Set disbursement<br>Instructions
+                </h3>
+                <p class="disbursement-process-step-description">
+                    Get your blood tests delivered at home collect a sample from the your blood tests.
+                </p>
+            </div>
+
+            <!-- Arrow -->
+            <div class="disbursement-process-arrow">
+                <img src="" alt="">
+            </div>
+
+            <!-- Step 2 -->
+            <div class="disbursement-process-step">
+                <div class="disbursement-process-step-number">02</div>
+                <h3 class="disbursement-process-step-title">
+                    Assembly retrieves<br>funds from your account
+                </h3>
+                <p class="disbursement-process-step-description">
+                    Get your blood tests delivered at home collect a sample from the your blood tests.
+                </p>
+            </div>
+
+            <!-- Arrow -->
+            <div class="disbursement-process-arrow">
+                <img src="" alt="">
+            </div>
+
+            <!-- Step 3 -->
+            <div class="disbursement-process-step">
+                <div class="disbursement-process-step-number">03</div>
+                <h3 class="disbursement-process-step-title">
+                    Assembly initiates<br>disbursement
+                </h3>
+                <p class="disbursement-process-step-description">
+                    Get your blood tests delivered at home collect a sample from the your blood tests.
+                </p>
+            </div>
+
+            <!-- Arrow -->
+            <div class="disbursement-process-arrow">
+                <img src="" alt="">
+            </div>
+
+            <!-- Step 4 -->
+            <div class="disbursement-process-step">
+                <div class="disbursement-process-step-number">04</div>
+                <h3 class="disbursement-process-step-title">
+                    Customer receives<br>funds payment
+                </h3>
+                <p class="disbursement-process-step-description">
+                    Get your blood tests delivered at home collect a sample from the your blood tests.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="testimonial-slider-section">
+    <div class="testimonial-slider-container">
+
+        <div class="testimonial-slider-header">
+            <span class="testimonial-slider-subtitle">TESTIMONIAL</span>
+            <h2 class="testimonial-slider-title">Meet Client Satisfaction</h2>
+        </div>
+
+        <div class="testimonial-slider-wrapper">
+            <div class="testimonial-slider-track">
+
+                <!-- Slide 1 -->
+                <div class="testimonial-slider-slide">
+                    <div class="testimonial-card">
+                        <div class="testimonial-card-rating">★★★★★</div>
+                        <h5 class="testimonial-card-title">Modern look & trending design</h5>
+                        <p class="testimonial-card-text">
+                            Get working experience to work with this amazing team & in future want to work
+                            together for bright future projects and also make deposit to freelancer.
+                        </p>
+                        <div class="testimonial-card-author">
+                            <img src="./img/gag.png" alt="">
+                            <div>
+                                <strong>Denny Hilguston</strong>
+                                <span>@dennyhil</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="testimonial-slider-slide">
+                    <div class="testimonial-card">
+                        <div class="testimonial-card-rating">★★★★★</div>
+                        <h5 class="testimonial-card-title">Design Quality & performance</h5>
+                        <p class="testimonial-card-text">
+                            Get working experience to work with this amazing team & in future want to work
+                            together for bright future projects and also make deposit to freelancer.
+                        </p>
+                        <div class="testimonial-card-author">
+                            <img src="./img/gag.png" alt="">
+                            <div>
+                                <strong>Denny Hilguston</strong>
+                                <span>@dennyhil</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="testimonial-slider-slide">
+                    <div class="testimonial-card">
+                        <div class="testimonial-card-rating">★★★★★</div>
+                        <h5 class="testimonial-card-title">Layout and organized layers</h5>
+                        <p class="testimonial-card-text">
+                            Get working experience to work with this amazing team & in future want to work
+                            together for bright future projects and also make deposit to freelancer.
+                        </p>
+                        <div class="testimonial-card-author">
+                            <img src="./img/gag.png" alt="">
+                            <div>
+                                <strong>Denny Hilguston</strong>
+                                <span>@dennyhil</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="testimonial-slider-slide">
+                    <div class="testimonial-card">
+                        <div class="testimonial-card-rating">★★★★★</div>
+                        <h5 class="testimonial-card-title">Modern look & trending design</h5>
+                        <p class="testimonial-card-text">
+                            Get working experience to work with this amazing team & in future want to work
+                            together for bright future projects and also make deposit to freelancer.
+                        </p>
+                        <div class="testimonial-card-author">
+                            <img src="./img/gag.png" alt="">
+                            <div>
+                                <strong>Denny Hilguston</strong>
+                                <span>@dennyhil</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="testimonial-slider-controls">
+            <button class="testimonial-slider-btn prev">←</button>
+            <button class="testimonial-slider-btn next">→</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="secure-payment-section">
+    <div class="secure-payment-container">
+
+        <div class="secure-payment-content">
+
+            <div class="secure-payment-visual-wrapper">
+                <div class="secure-payment-phone-floating">
+                    <img src="./img/рр.png" alt="">
+                </div>
+            </div>
+
+            <div class="secure-payment-text-wrapper">
+                <span class="secure-payment-subtitle">CORE FEATURES</span>
+
+                <h2 class="secure-payment-title">
+                    Secure Payment<br>
+                    Transaction System<br>
+                    with #1 Ranking
+                </h2>
+
+                <p class="secure-payment-description">
+                    Get your tests delivered at let home collect sample from the victory
+                    of the managements that supplies best design system guidelines ever.
+                    Get your tests delivered at let home collect sample.
+                </p>
+
+                <a href="#" class="secure-payment-button">Learn More</a>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="pricing-section-container">
+    <div class="pricing-section-wrapper">
+        <div class="pricing-background-overlay"></div>
+        <div class="disbursement-process-background-image1">
+            <img src="./img/tt.png" alt="tt">
+        </div>
+
+        <div class="pricing-header-container">
+            <span class="pricing-header-tag">WHAT'S THE FUNCTION</span>
+            <h2 class="pricing-header-title">Let's see how it works</h2>
+        </div>
+
+        <div class="pricing-period-selector-container">
+            <button class="pricing-period-button pricing-period-button--monthly" data-period="monthly">Monthly</button>
+            <button class="pricing-period-button pricing-period-button--yearly" data-period="yearly">Yearly</button>
+        </div>
+
+        <div class="pricing-cards-grid-container">
+            <div class="pricing-card-item pricing-card-item--free">
+                <div class="pricing-card-header text-left">
+                    <h3 class="pricing-card-title">Free Plan</h3>
+                    <p class="pricing-card-subtitle">For Small teams or office</p>
+                </div>
+                <ul class="pricing-card-features-list">
+                    <li class="pricing-card-feature-item">
+                        <img src="./img/crooss-green.png" alt="Check" class="pricing-card-feature-icon">
+                        <span class="pricing-card-feature-text">Ultimate access to all course, exercises and assessments</span>
+                    </li>
+                    <li class="pricing-card-feature-item">
+                        <img src="./img/crooss-green.png" alt="Check" class="pricing-card-feature-icon">
+                        <span class="pricing-card-feature-text">Free access for all kind of exercise corrections with downloads.</span>
+                    </li>
+                    <li class="pricing-card-feature-item">
+                        <img src="./img/crooss-green.png" alt="Check" class="pricing-card-feature-icon">
+                        <span class="pricing-card-feature-text">Total assessment corrections with free download access system</span>
+                    </li>
+                    <li class="pricing-card-feature-item">
+                        <img src="./img/cross-gray.png" alt="Cross" class="pricing-card-feature-icon">
+                        <span class="pricing-card-feature-text">Unlimited download of courses on the mobile app contents</span>
+                    </li>
+                    <li class="pricing-card-feature-item">
+                        <img src="./img/cross-gray.png" alt="Cross" class="pricing-card-feature-icon">
+                        <span class="pricing-card-feature-text">Download and print courses and exercises in PDF</span>
+                    </li>
+                </ul>
+                <button class="pricing-card-signup-button pricing-card-signup-button--free">Signup Now</button>
+            </div>
+
+            <div class="pricing-card-item pricing-card-item--premium">
+                <div class="pricing-card-badge">Recommended</div>
+                <div class="pricing-card-header text-right">
+                    <div class="head-info">
+                        <h3 class="pricing-card-title1">Premium</h3>
+                        <p class="pricing-card-subtitle">For startup enterprise</p>
+                    </div>
+                    <div class="pricing-card-price-container">
+                        <span class="pricing-card-price-label">Starting from</span>
+                        <span class="pricing-card-price-value" data-monthly="49.99" data-yearly="249.99">49.99</span>
+                        <span class="pricing-card-price-suffix">/mo</span>
+                    </div>
+                </div>
+                <ul class="pricing-card-features-list">
+                    <li class="pricing-card-feature-item">
+                        <img src="./img/crooss-green.png" alt="Check" class="pricing-card-feature-icon">
+                        <span class="pricing-card-feature-text1">Ultimate access to all course, exercises and assessments</span>
+                    </li>
+                    <li class="pricing-card-feature-item">
+                        <img src="./img/crooss-green.png" alt="Check" class="pricing-card-feature-icon">
+                        <span class="pricing-card-feature-text1">Free access for all kind of exercise corrections with downloads.</span>
+                    </li>
+                    <li class="pricing-card-feature-item">
+                        <img src="./img/crooss-green.png" alt="Check" class="pricing-card-feature-icon">
+                        <span class="pricing-card-feature-text1">Total assessment corrections with free download access system</span>
+                    </li>
+                    <li class="pricing-card-feature-item">
+                        <img src="./img/crooss-green.png" alt="Check" class="pricing-card-feature-icon">
+                        <span class="pricing-card-feature-text1">Unlimited download of courses on the mobile app contents</span>
+                    </li>
+                    <li class="pricing-card-feature-item">
+                        <img src="./img/crooss-green.png" alt="Check" class="pricing-card-feature-icon">
+                        <span class="pricing-card-feature-text1">Download and print courses and exercises in PDF</span>
+                    </li>
+                </ul>
+                <button class="pricing-card-signup-button pricing-card-signup-button--premium">Signup Now</button>
+            </div>
+        </div>
+    </div>
+</section>
+<div class="modal-overlay-container" style="display: none;">
+    <div class="modal-content-wrapper">
+        <span class="modal-close-button">&times;</span>
+
+        <h3 class="modal-header-title">Choose your action</h3>
+
+        <div class="modal-tabs-container">
+            <button class="modal-tab-button modal-tab-button--login active" data-tab="login">Log In</button>
+            <button class="modal-tab-button modal-tab-button--signup" data-tab="signup">Sign Up</button>
+        </div>
+
+        <form class="modal-form-container modal-form-container--login active" data-form="login">
+            <div class="modal-input-group">
+                <label class="modal-input-label">Email or Phone</label>
+                <div class="modal-contact-toggle">
+                    <label class="modal-contact-option">
+                        <input type="radio" name="contact-type" value="email" checked>
+                        <span class="modal-contact-text">Email</span>
+                    </label>
+                    <label class="modal-contact-option">
+                        <input type="radio" name="contact-type" value="phone">
+                        <span class="modal-contact-text">Phone</span>
+                    </label>
+                </div>
+                <input type="text" class="modal-input-field modal-input-field--email" placeholder="you@example.com">
+                <input type="tel" class="modal-input-field modal-input-field--phone" placeholder="+1 (555) 123-4567" style="display: none;">
+            </div>
+
+            <div class="modal-input-group">
+                <label class="modal-input-label">Password</label>
+                <input type="password" class="modal-input-field" placeholder="••••••••">
+            </div>
+
+            <button type="submit" class="modal-submit-button modal-submit-button--login">Log In</button>
+        </form>
+
+        <form class="modal-form-container modal-form-container--signup" data-form="signup" style="display: none;">
+            <div class="modal-input-group">
+                <label class="modal-input-label">Full Name</label>
+                <input type="text" class="modal-input-field" placeholder="John Doe">
+            </div>
+
+            <div class="modal-input-group">
+                <label class="modal-input-label">Email or Phone</label>
+                <div class="modal-contact-toggle">
+                    <label class="modal-contact-option">
+                        <input type="radio" name="contact-type-signup" value="email" checked>
+                        <span class="modal-contact-text">Email</span>
+                    </label>
+                    <label class="modal-contact-option">
+                        <input type="radio" name="contact-type-signup" value="phone">
+                        <span class="modal-contact-text">Phone</span>
+                    </label>
+                </div>
+                <label for="">
+                    <input type="text" class="modal-input-field modal-input-field--email-signup" placeholder="you@example.com">
+                    <input type="tel" class="modal-input-field modal-input-field--phone-signup" placeholder="+1 (555) 123-4567" style="display: none;">
+                </label>
+            </div>
+
+            <div class="modal-input-group">
+                <label for="">
+                    <label class="modal-input-label">Password</label>
+                    <input type="password" class="modal-input-field" placeholder="••••••••">
+                </label>
+            </div>
+
+            <div class="modal-input-group">
+                <label for="" class="modal-input-label">Confirm Password</label>
+                <input type="password" class="modal-input-field" placeholder="••••••••">
+            </div>
+
+            <button type="submit" class="modal-submit-button modal-submit-button--signup">Sign Up</button>
+        </form>
+
+        <p class="modal-plan-info" style="margin-top: 20px; font-size: 13px; color: #78909C; text-align: center;">
+            You are signing up for the <span class="modal-plan-name">Free</span> plan.
+        </p>
+    </div>
+</div>
+
+<section class="faq-section-container">
+    <div class="faq-section-wrapper">
+        <!-- Заголовок -->
+        <div class="faq-header-container">
+            <span class="faq-header-tag">FREQUENT QUESTION</span>
+            <h2 class="faq-header-title">Do you have any question</h2>
+        </div>
+
+        <!-- Список вопросов -->
+        <div class="faq-questions-list-container">
+            <!-- Вопрос 1 -->
+            <div class="faq-question-item">
+                <div class="faq-question-header">
+                    <img src="./img/plus.png" alt="Plus" class="faq-question-icon toggle-icon" data-toggle="faq-1">
+                    <span class="faq-question-text">How to contact with riders emergency?</span>
+                </div>
+                <div class="faq-answer-content" id="faq-1" style="display: none;">
+                    <p class="faq-answer-text">
+                        Get your blood tests delivered at let home collect sample from the victory of the managements that supplies best design system guidelines ever.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Вопрос 2 -->
+            <div class="faq-question-item">
+                <div class="faq-question-header">
+                    <img src="./img/plus.png" alt="Plus" class="faq-question-icon toggle-icon" data-toggle="faq-2">
+                    <span class="faq-question-text">App installation failed, how to update system information?</span>
+                </div>
+                <div class="faq-answer-content" id="faq-2" style="display: none;">
+                    <p class="faq-answer-text">
+                        Get your blood tests delivered at let home collect sample from the victory of the managements that supplies best design system guidelines ever.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Вопрос 3 (открыт по умолчанию) -->
+            <div class="faq-question-item faq-question-item--active">
+                <div class="faq-question-header">
+                    <img src="./img/plus.png" alt="Minus" class="faq-question-icon toggle-icon" data-toggle="faq-3">
+                    <span class="faq-question-text">Website reponse taking time, how to improve?</span>
+                </div>
+                <div class="faq-answer-content" id="faq-3" style="display: block;">
+                    <p class="faq-answer-text">
+                        Get your blood tests delivered at the home collect a sample from management news. Get your blood tests delivered at the home collect a sample from management news. Get your blood tests delivered at the home collect a sample from management news. Get your blood tests delivered at the home.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Вопрос 4 -->
+            <div class="faq-question-item">
+                <div class="faq-question-header">
+                    <img src="./img/plus.png" alt="Plus" class="faq-question-icon toggle-icon" data-toggle="faq-4">
+                    <span class="faq-question-text">New update fixed all bug and issues</span>
+                </div>
+                <div class="faq-answer-content" id="faq-4" style="display: none;">
+                    <p class="faq-answer-text">
+                        Get your blood tests delivered at let home collect sample from the victory of the managements that supplies best design system guidelines ever.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 
 
-    <script src="./js/app.js"></script>
-</main>
+
+
+
+
+<script src="./app.js"></script>
 </body>
 </html>
