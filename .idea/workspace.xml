@@ -4,7 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4f9e3131-4170-46bc-9182-814e1e74107d" name="Changes" comment="" />
+    <list default="true" id="4f9e3131-4170-46bc-9182-814e1e74107d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/img/korona.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/app.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -86,7 +92,14 @@
       <workItem from="1765818655695" duration="1435000" />
       <workItem from="1765854932438" duration="10086000" />
       <workItem from="1765942388269" duration="4693000" />
-      <workItem from="1766050479195" duration="1013000" />
+      <workItem from="1766050479195" duration="1316000" />
+      <workItem from="1766114677365" duration="2249000" />
+      <workItem from="1766117926954" duration="36000" />
+      <workItem from="1766117987649" duration="12000" />
+      <workItem from="1766118032007" duration="4327000" />
+      <workItem from="1766139640682" duration="5791000" />
+      <workItem from="1766148145749" duration="1471000" />
+      <workItem from="1766226523962" duration="1170000" />
     </task>
     <servers />
   </component>
